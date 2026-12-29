@@ -1,9 +1,9 @@
 {
-  "version": "0.5.4",
-  "tag": "v0.5.4-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.5.4-godot4/SOLFALL-Godot4-0.5.4-win64.zip",
-  "sha256": "edb9556c225a8510a3f5d6cc64d0a196d5b77ee9014b3e947ca81bb876be6813",
-  "size_bytes": 174007107,
-  "notes": "Emergency Arc Pistol ready from spawn in slot [2], Sol-1 spider grace period & reduced spider density, and a modern dark-glass sci-fi tactical overhaul for Build ([B]) and Research ([R]/[J]) menus.",
+  "version": "0.5.5",
+  "tag": "v0.5.5-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.5.5-godot4/SOLFALL-Godot4-0.5.5-win64.zip",
+  "sha256": "3360f7113cf9cf92e4329999d5807e08c08d8143cd1eabb452d408002e054a31",
+  "size_bytes": 172707237,
+  "notes": "Title Screen Continue Colony button & atomic save preservation across auto-updates, live color-coded required materials on every Build/Research/Craft card, and flush-mounted crashed spaceship thrusters.",
   "released": "2026-12-29"
 }
