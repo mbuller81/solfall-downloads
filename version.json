@@ -1,8 +1,8 @@
 {
-  "version": "0.3.3",
-  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.3.zip",
-  "sha256": "b63bd304ba36223180b507ca00195d488fd54cc9882c76214f7ed9141d46ea8f",
-  "notes": "v0.3.3: Move Building [M], Pack Up [X], automatic level foundations on slopes, Starter Grow Tray plus salvage food rations, and dimmed locked-building hints in the Build menu.",
-  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.3.zip",
-  "installerSha256": "32ae391b2fd01d6a9fa7a8613e2ba9972809297efeb59b69a4b36eeef11a03e3"
+  "version": "0.3.4",
+  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.4.zip",
+  "sha256": "3af92c35061d827f222c2bf4e3531f395da593cb82e19458374a64223855ee25",
+  "notes": "v0.3.4: fixed Tier 1-to-2 and Tier 2-to-3 crafting deadlocks, Basaltite now Tier 1, Battery Cells and Focusing Lenses rebalanced, tech-tree reachability tests, and glowing electric-blue blueprint canisters and wreck chests.",
+  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.4.zip",
+  "installerSha256": "edf60155d736f07052d02f311837f87ce46df2d8bd8b05d0050a97cf4bf121a8"
 }
