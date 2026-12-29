@@ -1,8 +1,8 @@
 {
-  "version": "0.3.4",
-  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.4.zip",
-  "sha256": "3af92c35061d827f222c2bf4e3531f395da593cb82e19458374a64223855ee25",
-  "notes": "v0.3.4: fixed Tier 1-to-2 and Tier 2-to-3 crafting deadlocks, Basaltite now Tier 1, Battery Cells and Focusing Lenses rebalanced, tech-tree reachability tests, and glowing electric-blue blueprint canisters and wreck chests.",
-  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.4.zip",
-  "installerSha256": "edf60155d736f07052d02f311837f87ce46df2d8bd8b05d0050a97cf4bf121a8"
+  "version": "0.4.0",
+  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.4.0.zip",
+  "sha256": "0b863868b5aa2431b2e5967e61e7e9682d85481bcf1bd38c3ee8230c0a6bd189",
+  "notes": "v0.4.0: graphics overhaul with Mars-sky lighting, modular space-station hubs with HAB/REF/LAB/FAB/BIO/PWR signs and connecting tunnels, mineral-vein ore rocks, a stainless crashed starship, holographic blueprints, and +25% oxygen and food drain.",
+  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.4.0.zip",
+  "installerSha256": "7e2507cddaf1f2b103e3cf27f88fc150b2dd455b3545f0e9732098627fc9dd49"
 }
