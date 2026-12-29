@@ -1,8 +1,8 @@
 {
-  "version": "0.5.2",
-  "tag": "v0.5.2-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.5.2-godot4/SOLFALL-Godot4-0.5.2-win64.zip",
-  "sha256": "05c3a7295c1885b66b244afe9533a3e4f9a27303a66d17cd4d034743d14ad36b",
-  "size_bytes": 177357804,
-  "notes": "v0.5.2: Bulletproof Windows touchpad turning (fixed MenuDim mouse-capture leak, HUD mouse-passthrough with zero blue focus flash, click-to-recapture without swinging, 2-finger Precision Touchpad swipe & Arrow-key turning on foot and in Mars Rover), plus sleek 1-line minimizable Objectives HUD ([O] cycles Compact / Full / Hidden)."
+  "version": "0.5.3",
+  "tag": "v0.5.3-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.5.3-godot4/SOLFALL-Godot4-0.5.3-win64.zip",
+  "sha256": "f288d675231f7fe91886db444db50bd3411a6cdc9c95274e5b90367c067cde92",
+  "size_bytes": 172860555,
+  "notes": "v0.5.3: Fixed starter HAB blocked entrance & rotated doorway, added wide right-side-up HAB & ship ramps, replaced floating tilted solar slab with a grounded solar array, upgraded colony building open airlocks & colliders, added in-place auto-updater (overwrites SOLFALL.exe cleanly with zero duplicate files), and restored the original SOLFALL Windows .exe icon."
 }
