@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.2.zip",
-  "sha256": "aa6a5d41569c38194e6716bd562b3024b716025b13665ad46649a669e8ad03a3",
-  "notes": "v0.3.2: seated scanned rocks and crystal ore deposits, a gloved EVA hand, doubled Regolith and Hematite yield, and crash salvage pickups.",
-  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.2.zip",
-  "installerSha256": "9ef171fd1c910f688a4f93323517600b7c6cdd8209cc74fc6dcb622b4f4b17da"
+  "version": "0.3.3",
+  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.3.zip",
+  "sha256": "b63bd304ba36223180b507ca00195d488fd54cc9882c76214f7ed9141d46ea8f",
+  "notes": "v0.3.3: Move Building [M], Pack Up [X], automatic level foundations on slopes, Starter Grow Tray plus salvage food rations, and dimmed locked-building hints in the Build menu.",
+  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.3.zip",
+  "installerSha256": "32ae391b2fd01d6a9fa7a8613e2ba9972809297efeb59b69a4b36eeef11a03e3"
 }
