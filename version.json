@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
-  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.4.0.zip",
-  "sha256": "0b863868b5aa2431b2e5967e61e7e9682d85481bcf1bd38c3ee8230c0a6bd189",
-  "notes": "v0.4.0: graphics overhaul with Mars-sky lighting, modular space-station hubs with HAB/REF/LAB/FAB/BIO/PWR signs and connecting tunnels, mineral-vein ore rocks, a stainless crashed starship, holographic blueprints, and +25% oxygen and food drain.",
-  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.4.0.zip",
-  "installerSha256": "7e2507cddaf1f2b103e3cf27f88fc150b2dd455b3545f0e9732098627fc9dd49"
+  "version": "0.4.1",
+  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.4.1.zip",
+  "sha256": "c3d2a13308a270ef48bb9d665ebc41295b93cf53e176fa689601de14b26406aa",
+  "notes": "v0.4.1: reachable salvage caches, rover ore unloading, first-build XP, night battery runtime, separated pack-up and suit repair, objective fixes, autosave reload on Game Over, spider wall collision, and visual polish for spiders, habitat interiors, the mining laser, and the EVA arm.",
+  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.4.1.zip",
+  "installerSha256": "ec3661b5206005781db6e364453a3e325d3e1001c0ad1bfff41d5f95fabc955c"
 }
