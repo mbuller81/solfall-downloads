@@ -1,0 +1,8 @@
+{
+  "version": "0.5.1",
+  "tag": "v0.5.1-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.5.1-godot4/SOLFALL-Godot4-0.5.1-win64.zip",
+  "sha256": "0d636fbf7634802792f495342192bf723f85ffe648e0c9047b306b863e7e6bb4",
+  "size_bytes": 177487716,
+  "notes": "v0.5.1: 5x-10x faster laptop GPU performance (new Medium Laptop default, incremental sky, optimized rocks/shaders/9.6K-tri spiders), fixed off-screen Settings & menus, 3D Resolution Scale slider + live FPS counter, and built-in Auto-Updater."
+}
