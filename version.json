@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
-  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.1.zip",
-  "sha256": "739792237fe5db3cb0effc2d84ae5d23a6b38925794bd59ee39f3c84fce454e1",
-  "notes": "v0.3.1: photogrammetry-scanned Martian rocks and ore deposits, with CC0 Poly Haven models.",
-  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.1.zip",
-  "installerSha256": "f7d7cd753552e32ab8bd61b141adb33dafb4bbae21a1d9db12558db6dfef7781"
+  "version": "0.3.2",
+  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.2.zip",
+  "sha256": "aa6a5d41569c38194e6716bd562b3024b716025b13665ad46649a669e8ad03a3",
+  "notes": "v0.3.2: seated scanned rocks and crystal ore deposits, a gloved EVA hand, doubled Regolith and Hematite yield, and crash salvage pickups.",
+  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.2.zip",
+  "installerSha256": "9ef171fd1c910f688a4f93323517600b7c6cdd8209cc74fc6dcb622b4f4b17da"
 }
