@@ -1,9 +1,9 @@
 {
-  "version": "0.6.0",
-  "tag": "v0.6.0-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.0-godot4/SOLFALL-Godot4-0.6.0-win64.zip",
-  "sha256": "0032a6beaec5e5669d2ac9018480be9df3315037b4062220947f4f592e0a0340",
-  "size_bytes": 175710178,
-  "notes": "Realistic Scout & Mining Drones + Drone Bay, sleek pearl-white & carbon Vanguard MK-I Humanoid mining/combat robots, [U] Autonomous Fleet command console, always-accessible adaptive building ramps, and 0-power Emergency Shelter O2 recharge fix.",
+  "version": "0.6.1",
+  "tag": "v0.6.1-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.1-godot4/SOLFALL-Godot4-0.6.1-win64.zip",
+  "sha256": "29c01ab30890b0bd0dbf0cf5979175fefbe3bb3d899fdf1ba5e7dadf9c34bdd9",
+  "size_bytes": 175544578,
+  "notes": "Realistic first-person EVA spacesuit arm & weighted pickaxe swing, refined Vanguard MK-I Humanoid & Scout/Mining Drones with woven carbon & ceramic-pearl PBR, space-modern dark-glass Title Screen, Emergency Shelter exit & interior cleanup, and 10 salvageable crashed-ship wreckage pieces + richer early base materials.",
   "released": "2026-12-29"
 }
