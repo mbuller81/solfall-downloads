@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.0.zip",
-  "sha256": "cd0c38738cb37d4e186bbb54fdb523f3e102d7fd6d4ee8a61f61c431932a5732",
-  "notes": "v0.3.0: 20 starting food and 10 water, walkable crashed ship, realistic ore and pickaxe, touchpad look, solar flares every 10 sols, and in-game How to Play.",
-  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.0.zip",
-  "installerSha256": "628666f6c5d4d688a1cae7c1aad37b05f41264c2ba98be6be146703f5b221c0e"
+  "version": "0.3.1",
+  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.1.zip",
+  "sha256": "739792237fe5db3cb0effc2d84ae5d23a6b38925794bd59ee39f3c84fce454e1",
+  "notes": "v0.3.1: photogrammetry-scanned Martian rocks and ore deposits, with CC0 Poly Haven models.",
+  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.1.zip",
+  "installerSha256": "f7d7cd753552e32ab8bd61b141adb33dafb4bbae21a1d9db12558db6dfef7781"
 }
