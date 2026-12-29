@@ -15,11 +15,11 @@
       <a href="index.html">Download</a>
       <a href="how-to-play.html" aria-current="page">How to Play</a>
     </nav>
-    <div class="ver">v0.2.2</div>
+    <div class="ver">v0.3.0</div>
   </header>
 
   <div class="howto-hero" style="background-image: linear-gradient(180deg, rgba(12,8,7,0.35), rgba(12,8,7,0.9)), url('assets/key-art.jpg');">
-    <p class="eyebrow">FIELD MANUAL • v0.2.2</p>
+    <p class="eyebrow">FIELD MANUAL • v0.3.0</p>
     <h1>How to Play</h1>
     <p>Crash-land in the Jezero Sector, keep the suit alive, and build a pressurized colony you can walk inside. This guide is generated from the current game data.</p>
   </div>
@@ -28,24 +28,24 @@
     <aside class="toc">
       <b>On this page</b>
       <ol>
-        <li><a href="#install">Install and launch</a></li>
-        <li><a href="#first-sol">Your first sol</a></li>
-        <li><a href="#controls">Controls</a></li>
-        <li><a href="#hud">HUD and survival meters</a></li>
-        <li><a href="#loop">Core loop</a></li>
-        <li><a href="#mining">Active mining</a></li>
-        <li><a href="#buildings">Buildings</a></li>
-        <li><a href="#roles">Crew roles</a></li>
-        <li><a href="#objectives">Objective chain</a></li>
-        <li><a href="#hazards">Hazards</a></li>
-        <li><a href="#relays">Relay posts and zones</a></li>
-        <li><a href="#saving">Saving</a></li>
-        <li><a href="#tips">Tips</a></li>
+        <li><a href="#howto-install">Install and launch</a></li>
+        <li><a href="#howto-first-sol">Your first sol</a></li>
+        <li><a href="#howto-controls">Controls</a></li>
+        <li><a href="#howto-hud">HUD and survival meters</a></li>
+        <li><a href="#howto-loop">Core loop</a></li>
+        <li><a href="#howto-mining">Active mining</a></li>
+        <li><a href="#howto-buildings">Buildings</a></li>
+        <li><a href="#howto-roles">Crew roles</a></li>
+        <li><a href="#howto-objectives">Objective chain</a></li>
+        <li><a href="#howto-hazards">Hazards</a></li>
+        <li><a href="#howto-relays">Relay posts and zones</a></li>
+        <li><a href="#howto-saving">Saving</a></li>
+        <li><a href="#howto-tips">Tips</a></li>
       </ol>
     </aside>
 
     <main class="howto-main">
-      <section id="install">
+      <section id="howto-install">
         <h2>Install and launch</h2>
         <ol>
           <li>Download the Windows zip from the <a href="index.html">download page</a> and unzip it.</li>
@@ -56,14 +56,14 @@
         <p>You can also unzip the game-only files and open <code>index.html</code> directly. The Windows shortcut is the supported path for automatic updates.</p>
       </section>
 
-      <section id="first-sol">
+      <section id="howto-first-sol">
         <h2>Your first sol</h2>
         <figure class="howto-shot">
           <img src="assets/02-crash-site-hud.png" alt="Crash site HUD on Sol 1" />
           <figcaption>The crash site at the start of a new expedition. Salvage the ship, then raise a shelter before night.</figcaption>
         </figure>
         <ol>
-          <li>Choose a crew role, then walk into the crashed ship through the open rear ramp. Press <b>E</b> on a salvage crate.</li>
+          <li>Choose a crew role. A new expedition starts with 20 Food and 10 Water, then walk into the crashed ship through the open rear ramp and cockpit aisle. Press <b>E</b> on a salvage crate for extra supplies.</li>
           <li>Press <b>B</b>, place an Emergency Shelter (8 Scrap), and walk in through the airlock. Sleep on the bunk with <b>E</b> to restore Rest and skip ahead in the sol.</li>
           <li>Press <b>Q</b> to scan. Starter deposits of Regolith, Hematite, and Glacial Ice sit near the pad. Hold Left Click to mine, and watch for a glowing Rich Seam.</li>
           <li>Build a Solar Array, then MOXIE O₂, a CO₂ Scrubber, and a Thermal Regulator.</li>
@@ -73,17 +73,17 @@
         <p>The first ~1.5 sols near the landing site stay peaceful so you can raise shelter and life support. A sol lasts 180 seconds of real time.</p>
       </section>
 
-      <section id="controls">
+      <section id="howto-controls">
         <h2>Controls</h2>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Action</th><th>Input</th></tr></thead>
             <tbody>
-              <tr><td>Move</td><td>WASD or Arrow Up / Down. A/D strafe.</td></tr>
-              <tr><td>Keyboard-only look</td><td>Arrow Left / Right turn the view. No mouse required.</td></tr>
-              <tr><td>Mouse look</td><td>Click the screen for pointer lock, then move the mouse.</td></tr>
+              <tr><td>Move</td><td>WASD or Arrow Up / Down. A/D strafe. Look still works while these keys are held.</td></tr>
+              <tr><td>Keyboard turning</td><td><b>← / → Arrow Keys</b> turn the view with a smooth ease-in and ease-out. No touchpad required.</td></tr>
+              <tr><td>Touchpad / mouse look</td><td>Click the screen for pointer lock, then swipe the touchpad or move the mouse. Touchpad mode is on by default and smooths bursty laptop deltas.</td></tr>
               <tr><td>Simple Look</td><td>Pause menu → Look Mode → Simple (Hold Right-Click).</td></tr>
-              <tr><td>Sensitivity / Invert Y / Mouse Smoothing</td><td>Pause menu sliders and checkboxes. Smoothing defaults to OFF.</td></tr>
+              <tr><td>Touchpad mode / sensitivity / acceleration</td><td>Pause menu. Touchpad mode uses its own sensitivity slider and a mild acceleration curve. Mouse Smoothing stays optional and defaults to OFF.</td></tr>
               <tr><td>Level view</td><td><b>C</b></td></tr>
               <tr><td>Sprint / Jump</td><td>Shift toggles sprint. Space jumps. Sprint needs Rest above 8.</td></tr>
               <tr><td>Mine / use tool</td><td>Hold Left Click while slot 1 is active.</td></tr>
@@ -98,13 +98,15 @@
               <tr><td>Drink / Eat / Repair suit</td><td><b>H</b> / <b>G</b> / <b>X</b> (repair costs 2 Ferrite).</td></tr>
               <tr><td>Tool / Weapon</td><td><b>1</b> tool, <b>2</b> weapon after a weapon is crafted.</td></tr>
               <tr><td>Pause</td><td><b>Esc</b></td></tr>
+              <tr><td>Save Game</td><td>Pause menu → <b>Save Game</b>, or press <b>F5</b>. A toast confirms <b>Game saved</b>.</td></tr>
+              <tr><td>Load Game</td><td>Title screen or pause menu. Lists the manual save and sol autosaves.</td></tr>
             </tbody>
           </table>
         </div>
         <p>A gamepad is also supported: left stick moves, right stick looks, A interacts, and the right trigger mines.</p>
       </section>
 
-      <section id="hud">
+      <section id="howto-hud">
         <h2>HUD and survival meters</h2>
         <figure class="howto-shot">
           <img src="assets/01-shelter-interior-bunk.png" alt="Shelter interior with survival HUD" />
@@ -131,7 +133,7 @@
         <p>The top bar shows sol and clock, weather, colony power and battery, distance zone, and a pressurized / relay badge. The ore hold starts at 12 m³. Cargo Pods raise it to 22 m³, and a Cargo Trailer to 36 m³.</p>
       </section>
 
-      <section id="loop">
+      <section id="howto-loop">
         <h2>Core loop</h2>
         <ol>
           <li><b>Survey and mine</b> finite deposits. Haul ore in the suit hold or the rover hold (60 m³).</li>
@@ -163,7 +165,7 @@
         </ul>
       </section>
 
-      <section id="mining">
+      <section id="howto-mining">
         <h2>Active mining</h2>
         <ul>
           <li>Press <b>Q</b> to ping deposits and reveal glowing <b>Rich Seams</b>. Mining a seam grants +50% yield.</li>
@@ -174,7 +176,7 @@
         </ul>
       </section>
 
-      <section id="buildings">
+      <section id="howto-buildings">
         <h2>Buildings</h2>
         <p>Walk-in buildings use an airlock. Exterior walls are solid. Build mode blocks placements that overlap you or existing colliders.</p>
         
@@ -236,7 +238,7 @@
         </ul>
       </section>
 
-      <section id="roles">
+      <section id="howto-roles">
         <h2>Crew roles</h2>
         <p>New Game asks for one crew background. Bonuses, starting skills, and the drawback stay for the expedition.</p>
         <div class="role-cards">
@@ -288,7 +290,7 @@
         </ul>
       </section>
 
-      <section id="objectives">
+      <section id="howto-objectives">
         <h2>Objective chain</h2>
         <ol>
           <li>Salvage scrap &amp; rations from your crashed ship (walk in &amp; press E)</li>
@@ -307,11 +309,11 @@
         <p>The HUD shows the current objective and live have/need progress. Completing steps also unlocks extra survival meters.</p>
       </section>
 
-      <section id="hazards">
+      <section id="howto-hazards">
         <h2>Hazards</h2>
         <ul>
           <li><b>Dust storms</b> cut Solar Array output to 25% and throw grit across the visor. Batteries or a Nuclear Reactor keep life support running.</li>
-          <li><b>Solar flares</b> warn on the HUD, then spike radiation. Get inside a Radiation Storm Shelter or another shielded building. The Habitat shields 78%; the Emergency Shelter shields 65%.</li>
+          <li><b>Solar flares</b> happen once every 10 sols, on sol 10, 20, 30, and so on. The HUD warns first so you can get inside. There are no random flares in between. Get inside a Radiation Storm Shelter or another shielded building. The Habitat shields 78%; the Emergency Shelter shields 65%.</li>
           <li><b>Night cold</b> drains suit power faster. Sleep through the night in a bunk when Rest is low.</li>
           <li><b>Base power loss</b> takes active life support and heating offline. The Emergency Shelter stays passively safe only while the colony has no power consumers.</li>
         </ul>
@@ -329,7 +331,7 @@
         <p>Craft a Plasma Cutter, then a Pulse Rifle, and press <b>2</b> to fight. Defense Turrets destroy rogue drones within 34 m. Creatures drop Alien Chitin and Biogel Resin for Chitin Exo-Plating. Far-zone Sand Burrowers are tougher and announce themselves with a ground tremor.</p>
       </section>
 
-      <section id="relays">
+      <section id="howto-relays">
         <h2>Relay posts and distance zones</h2>
         <ul>
           <li><b>SAFE BASIN</b> — within 45 m of the origin.</li>
@@ -339,20 +341,22 @@
         <p>When you travel more than 45 m from the origin, a COLONY BASE beacon points home. O₂/Power Relay Posts chain a lifeline: a relay is active when the colony is powered and the post is within 55 m of a non-relay building or another active relay. Stand within 16 m of an active relay to refill suit O₂ and Power.</p>
       </section>
 
-      <section id="saving">
+      <section id="howto-saving">
         <h2>Saving</h2>
-        <p>SOLFALL autosaves to browser <code>localStorage</code> every 15 seconds, and also when you sleep, build, or trigger other major actions. The pause menu has a manual Save button. Continue Colony appears on the title screen when a save exists. On Microsoft Edge, local <code>file://</code> pages share one storage area, so reinstalling into the current game folder keeps the same colony save.</p>
+        <p>Press <b>F5</b> or use <b>Save Game</b> in the pause menu to write the manual save slot. A <b>Game saved</b> toast confirms it. Continue Colony loads the most recent save.</p>
+        <p>At the start of every new sol, SOLFALL keeps a rotating set of the last 3 sol autosaves, labelled <b>Sol N autosave</b>. It also autosaves when the window is closed or hidden, so quitting does not lose progress. A silent autosave still runs every 15 seconds.</p>
+        <p><b>Load Game</b> lists the manual save and autosave slots with sol number, timestamp, and play time. You can delete a slot from that screen. <b>Export Save</b> writes a <code>.json</code> backup, and <b>Import Save</b> restores one. Saves stay in browser <code>localStorage</code>, which works under <code>file://</code> in Microsoft Edge app mode. Existing v0.2.x colonies migrate automatically and keep their progress.</p>
       </section>
 
-      <section id="tips">
+      <section id="howto-tips">
         <h2>Tips</h2>
         <ul>
           <li>Salvage the ship first. The Emergency Shelter costs only Scrap.</li>
           <li>Scan before you wander. Rich Seams are the fastest early ore.</li>
           <li>Refine Glacial Ice when Water unlocks. Do not wait until the meter is empty.</li>
           <li>Place relays before long mid-belt trips so the suit can refill on the way back.</li>
-          <li>Watch the flare warning. A Radiation Storm Shelter is the only 100% shield.</li>
-          <li>If pointer lock feels sticky, switch to Simple Look or play keyboard-only with the arrow keys.</li>
+          <li>Watch the flare warning on sol 10, 20, 30, and later multiples of 10. A Radiation Storm Shelter is the only 100% shield.</li>
+          <li>If the laptop touchpad feels jumpy, leave Touchpad mode on. You can also turn with the <b>← / → Arrow Keys</b>, or switch to Simple Look.</li>
           <li>Keep the Solar Array in mind at dusk. Night drops solar output to 0 kW.</li>
         </ul>
       </section>

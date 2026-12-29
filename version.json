@@ -1,8 +1,8 @@
 {
-  "version": "0.2.2",
-  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.2.2.zip",
-  "sha256": "216eaa955b4e3da71d0ea059255d295966ceb75994f7d9cf7d69f42968f254a0",
-  "notes": "First public Windows download. Auto-updating Edge app install, solid collision, smoother camera, and survival balance from v0.2.2.",
-  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.2.2.zip",
-  "installerSha256": "3872af6f17f648a052370e3506cac3532d9d6c2240db0a5b25501fe5cb521b86"
+  "version": "0.3.0",
+  "zip": "https://mbuller81.github.io/solfall-downloads/SOLFALL-game-0.3.0.zip",
+  "sha256": "cd0c38738cb37d4e186bbb54fdb523f3e102d7fd6d4ee8a61f61c431932a5732",
+  "notes": "v0.3.0: 20 starting food and 10 water, walkable crashed ship, realistic ore and pickaxe, touchpad look, solar flares every 10 sols, and in-game How to Play.",
+  "installer": "https://mbuller81.github.io/solfall-downloads/SOLFALL-0.3.0.zip",
+  "installerSha256": "628666f6c5d4d688a1cae7c1aad37b05f41264c2ba98be6be146703f5b221c0e"
 }
