@@ -1,9 +1,9 @@
 {
-  "version": "0.5.6",
-  "tag": "v0.5.6-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.5.6-godot4/SOLFALL-Godot4-0.5.6-win64.zip",
-  "sha256": "100762241388d9ac35ebb0efc28b14d39ef98b812a7112c51b48c3df62afa390",
-  "size_bytes": 172880437,
-  "notes": "Fixed Game Over screen buttons & dead-save protection, pushed spiders farther out (155m+) with ~40% lower bite damage, and fixed 6 end-to-end walkthrough bugs (HUD overlap, 720p Title fit, direct menu switching, Rover exit safety, keybar & Help manual).",
+  "version": "0.6.0",
+  "tag": "v0.6.0-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.0-godot4/SOLFALL-Godot4-0.6.0-win64.zip",
+  "sha256": "0032a6beaec5e5669d2ac9018480be9df3315037b4062220947f4f592e0a0340",
+  "size_bytes": 175710178,
+  "notes": "Realistic Scout & Mining Drones + Drone Bay, sleek pearl-white & carbon Vanguard MK-I Humanoid mining/combat robots, [U] Autonomous Fleet command console, always-accessible adaptive building ramps, and 0-power Emergency Shelter O2 recharge fix.",
   "released": "2026-12-29"
 }
