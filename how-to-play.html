@@ -15,11 +15,11 @@
       <a href="index.html">Download</a>
       <a href="how-to-play.html" aria-current="page">How to Play</a>
     </nav>
-    <div class="ver">v0.6.3</div>
+    <div class="ver">v0.6.4</div>
   </header>
 
   <div class="howto-hero" style="background-image: linear-gradient(180deg, rgba(12,8,7,0.35), rgba(12,8,7,0.9)), url('assets/key-art.jpg');">
-    <p class="eyebrow">FIELD MANUAL • v0.6.3</p>
+    <p class="eyebrow">FIELD MANUAL • v0.6.4</p>
     <h1>How to Play</h1>
     <p>Crash-land in the Jezero Sector, keep your suit alive, and build a pressurized colony you can walk inside. Press <b>F1</b> in game to open the built-in field reference.</p>
   </div>
@@ -44,7 +44,7 @@
       <section id="install">
         <h2>Install and launch</h2>
         <ol>
-          <li>Download <b>SOLFALL-Godot4-0.6.3-win64.zip</b> from the <a href="index.html">download page</a>.</li>
+          <li>Download <b>SOLFALL-Godot4-0.6.4-win64.zip</b> from the <a href="index.html">download page</a>.</li>
           <li>Right-click the zip, choose <b>Extract All</b>, and unzip it anywhere on your PC.</li>
           <li>Open the unzipped folder and double-click <b>SOLFALL.exe</b>.</li>
           <li>If Windows SmartScreen shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
@@ -104,8 +104,8 @@
           <li><b>Food and Water.</b> Both meters drain over time. Open Cargo with <b>Tab</b> and use <b>Eat</b> or <b>Drink</b> to restore them from your stored rations and water. A Galley makes each ration or drink 40% more nourishing. If either meter reaches zero, you lose health.</li>
           <li><b>Suit power and heat.</b> Suit power drains faster at night, and the helmet lamp uses extra power. A powered Thermal Regulator recharges suit power while you are inside. With no suit power, you move at 60% speed and your body temperature starts to fall. At 34 °C or lower, you lose health.</li>
           <li><b>Suit integrity.</b> Press <b>X</b> to patch the suit for 2 Scrap or 1 Metal Plate.</li>
-          <li><b>Rest.</b> Press <b>E</b> on a bunk to sleep. Sleeping restores rest, health, oxygen, and suit power, uses 4 Food, and moves time ahead to the next morning.</li>
-          <li><b>Power.</b> Solar Arrays produce power in daylight and none at night. Battery Banks store power for the night, and the Nuclear Reactor produces steady power day and night. Each corridor between buildings draws 1.5 kW. If the grid goes offline, powered buildings stop working.</li>
+          <li><b>Rest.</b> Press <b>E</b> on a bunk to sleep. Sleeping restores rest, health, oxygen, and suit power, uses 4 Food, and moves time ahead to the next morning. Letting Rest hit 0% slows movement and mining, dims your vision, and gradually drains health until you sleep.</li>
+          <li><b>Power.</b> Your Starter HAB's solar panel (+4 kW) and built Solar Arrays (+8 kW) produce power in daylight and none at night. Battery Banks store power for the night, and the Nuclear Reactor produces steady power day and night. Each corridor between buildings draws 1.5 kW. If the grid goes offline, powered buildings stop working.</li>
           <li><b>Radiation.</b> Being outdoors slowly adds radiation. Buildings block part of it, and the Radiation Storm Shelter blocks all of it.</li>
         </ul>
         <p>Walk up the ramp of your crashed ship and press <b>E</b> on the salvage crate for 12 Scrap, 6 Ferrite, 4 Silicate, and emergency rations and water.</p>
@@ -118,9 +118,9 @@
           <li>Face an ore rock and use <b>Left Click</b> to swing your mining tool. The Hand Pickaxe mines Regolith, Hematite, Silicate Rock, Glacial Ice, and Basaltite. The Tier 2 Mining Drill also mines Sulfarite, Olivine, and Titanite, and the Tier 3 Mining Laser also mines Aresite.</li>
           <li>Ore goes into your suit ore hold, which holds 120 units. Cargo upgrades raise this.</li>
           <li>Carry ore to any base building and press <b>E</b> to unload it into base storage.</li>
-          <li>Build a Refinery, open <b>Tab</b>, and choose the <b>Refinery</b> tab. Each refine processes up to 10 ore into minerals. Glacial Ice refines into Water.</li>
+          <li>Build a Refinery, walk inside it, open <b>Tab</b>, and choose the <b>Refinery</b> tab. Each refine processes up to 10 ore into minerals. Glacial Ice refines into Water.</li>
         </ol>
-        <p>Use the Fabricator Workshop and the <b>Parts</b> tab in <b>Tab</b> to turn minerals into parts such as Metal Plates, Structural Beams, and Glass Panels. Some parts need a researched blueprint first.</p>
+        <p>Walk inside your Fabricator Workshop and use the <b>Parts</b> or <b>Fabricator</b> tabs in <b>Tab</b> to turn minerals into parts such as Metal Plates, Structural Beams, and Glass Panels. Some parts need a researched blueprint first.</p>
       </section>
 
       <section id="building">
@@ -131,7 +131,7 @@
           <li>Foundations level themselves on slopes.</li>
           <li>Pressurized buildings within 14 m of each other connect automatically with walkable pressurized corridors.</li>
           <li>Look at a building and press <b>M</b> to move it. Look at a building and hold <b>V</b> to pack it up for a full refund of its materials.</li>
-          <li>Early priorities are power (Solar Array), life support (O₂ Generator, CO₂ Scrubber, Thermal Regulator), a Refinery, a Fabricator Workshop, and a Research Lab.</li>
+          <li>Early priorities are power (Solar Array), life support (Oxygen Extractor, CO₂ Scrubber, Thermal Regulator, O₂/Power Relay Post), a Refinery, a Fabricator Workshop, and a Research Lab.</li>
           <li>For food, the Starter Grow Tray grows Food from day one while it has water and power. The Greenhouse grows more later.</li>
         </ul>
       </section>
@@ -139,7 +139,7 @@
       <section id="research">
         <h2>Research and skills</h2>
         <ul>
-          <li>Build a Research Lab, then press <b>R</b> or <b>J</b> to open Research. Research costs materials and runs in real time in the background.</li>
+          <li>Build a Research Lab, walk inside it, then press <b>R</b> or <b>J</b> to start Research. Research costs materials and runs in real time in the background while you explore.</li>
           <li>Research comes in three tiers: Basic takes 28–40 s, Mid takes 90–150 s, and High takes 260–360 s. To start a Mid or High tier project, you must first finish at least one project from the tier below.</li>
           <li>Only one project runs at a time. You can cancel it for a full material refund.</li>
           <li>Glowing blueprint canisters found out in the field can unlock a blueprint directly when you pick them up with <b>E</b>.</li>
@@ -152,8 +152,8 @@
         <ul>
           <li>Press <b>U</b> to open the Autonomous Fleet panel. Drones and humanoid robots are fabricated at the Fabricator Workshop.</li>
           <li>The Scout Drone and Mining Drone need the <b>Drone Bay &amp; Telemetry</b> research. The Vanguard MK-I Humanoid needs <b>Vanguard Humanoid Robotics</b>.</li>
-          <li>You start with bandwidth for 2 drones and 2 humanoid robots. Each Drone Bay adds 2 drone slots and 1 humanoid slot.</li>
-          <li>Each humanoid robot has a directive you set on its card: <b>Auto (Mine &amp; Defend)</b>, <b>Mine Only</b>, or <b>Guard / Fight</b>. You can also press <b>E</b> on a robot to cycle its directive.</li>
+          <li>You begin with a starter Vanguard MK-I humanoid robot outside your HAB (bandwidth for 2 drones and 3 humanoid robots). Each Drone Bay adds 2 drone slots and 1 humanoid slot.</li>
+          <li>Robots start <b>Idle</b> awaiting your orders. Assign a directive on its card in <b>U</b>: <b>Idle</b>, <b>Auto (Mine &amp; Defend)</b>, <b>Mine Only</b>, or <b>Guard / Fight</b>. You can also press <b>E</b> on a robot to cycle its directive or field-repair it if disabled.</li>
           <li>Mining units haul ore back to base. The panel shows drone bandwidth, humanoid bays, and total ore hauled.</li>
         </ul>
       </section>
@@ -171,10 +171,10 @@
       <section id="daynight">
         <h2>Day, night, and solar flares</h2>
         <ul>
-          <li>In v0.6.3, one sol lasts 4 real minutes. About 70% of each sol is daylight and about 30% is night.</li>
+          <li>In v0.6.4, one sol lasts 16 real minutes: 80% daylight and 20% night.</li>
           <li>Solar Arrays stop producing power at night, and nights are much colder, so suit power drains faster.</li>
           <li>Solar flares happen only on every 10th sol: Sol 10, 20, 30, and so on. A warning appears before the flare hits. Get inside, ideally a Radiation Storm Shelter.</li>
-          <li>Hostile alien creatures roam the surface. Your Emergency Arc Pistol is ready from the start on <b>2</b>, and powered Auto-Turrets defend the base.</li>
+          <li>A hostile alien predator — the Rift Stalker — roams the outer ridges. Your Emergency Arc Pistol is ready from the start on <b>2</b>, and powered Auto-Turrets defend the base.</li>
         </ul>
       </section>
     </main>

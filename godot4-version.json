@@ -1,10 +1,10 @@
 {
-  "version": "0.6.3",
-  "tag": "v0.6.3-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.3-godot4/SOLFALL-Godot4-0.6.3-win64.zip",
-  "sha256": "8fb9b72854d3b92ab40f727e6a6857ecdf135f503e55626955d010aeeae107d0",
-  "size_bytes": 184471255,
-  "notes": "Fixed first-person EVA arm with zero open space and zoomed-out pickaxe framing showing the full forged head, realistic sculpted Emergency Arc Pistol held in the EVA arm with holographic micro-sight, walkable auto-connecting pressurized glass corridors between nearby buildings, non-overlapping distance-faded ore scan labels, and a lived-in modern sci-fi Habitat interior.",
-  "released": "2026-12-29",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.3-godot4/SOLFALL-Godot4-0.6.3-win64.zip"
+  "version": "0.6.4",
+  "tag": "v0.6.4-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.4-godot4/SOLFALL-Godot4-0.6.4-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.4-godot4/SOLFALL-Godot4-0.6.4-win64.zip",
+  "sha256": "644834ca1c9583e2df26471a03cebf540f24bc4ad2970910f963132f16913dcd",
+  "size_bytes": 176106618,
+  "notes": "Long 16-minute Martian sols with 80% daylight / 20% night, open docked doorways on both sides of connected buildings with auto-relocated interior consoles, indoor station requirements for Refinery/Workshop/Lab, a starter humanoid robot you command in [U], a new alien predator called the Rift Stalker, plus QA fixes (Starter HAB solar power, Drill Rig mining, Relay Post O2/power refill, outdoor suit CO2 scrubbing, robot collision/depletion/tool-tier/0-HP & IDLE default, rescaled 960s survival drains, Rest=0 fatigue, scrollable 1600x900 UI, brighter night & glowing windows, and role/skill bonuses).",
+  "released": "2026-12-29"
 }
