@@ -16,33 +16,33 @@
         <a href="index.html" aria-current="page">Download</a>
         <a href="how-to-play.html">How to Play</a>
       </nav>
-      <div class="ver">v0.6.8</div>
+      <div class="ver">v0.6.9</div>
     </header>
     <main class="hero-copy">
       <p class="eyebrow">JEZERO SECTOR • FIRST-PERSON MARS SURVIVAL</p>
       <h1>Crash-land on Mars.<br />Build a colony you can walk inside.</h1>
       <p class="pitch">SOLFALL is an original first-person 3D survival game for Windows. Mine finite ore deposits, refine minerals, research blueprints, fabricate parts, and keep oxygen, water, food, and suit integrity alive through freezing nights and solar flares.</p>
       <div class="hero-actions">
-        <a class="download" href="https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.8-godot4/SOLFALL-Godot4-0.6.8-win64.zip">Download for Windows</a>
+        <a class="download" href="https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.9-godot4/SOLFALL-Godot4-0.6.9-win64.zip">Download for Windows</a>
         <a class="howto-link" href="how-to-play.html">How to Play</a>
       </div>
-      <p class="meta">Windows 10/11 (64-bit) • Native .exe • about 173 MiB • auto-updates on launch</p>
+      <p class="meta">Windows 10/11 (64-bit) • Native .exe • about 168 MiB • auto-updates on launch</p>
     </main>
   </div>
 
   <section class="panel" id="install">
     <p class="eyebrow">NATIVE WINDOWS BUILD • GODOT 4</p>
-    <h2>Install SOLFALL v0.6.8</h2>
+    <h2>Install SOLFALL v0.6.9</h2>
     <p class="pitch">A native Windows game built with Godot 4: curved colony modules linked by walkable pressurized corridors, a drivable six-wheeled exploration rover, hostile alien creatures, and real-time Mars lighting.</p>
     <ol class="steps">
-      <li>Download <b>SOLFALL-Godot4-0.6.8-win64.zip</b> and unzip it anywhere on your PC.</li>
+      <li>Download <b>SOLFALL-Godot4-0.6.9-win64.zip</b> and unzip it anywhere on your PC.</li>
       <li>Double-click <b>SOLFALL.exe</b> (uses Direct3D 12 by default).</li>
       <li>If Windows SmartScreen shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
       <li>Optional Vulkan fallback: run <code>SOLFALL.exe --rendering-driver vulkan</code> from Command Prompt or PowerShell.</li>
     </ol>
     <p class="note">SOLFALL checks for updates on launch. When a new version is available, the title screen offers a <b>Download &amp; Update</b> button that installs it and keeps your saved colonies.</p>
-    <p class="meta">Windows 10/11 (64-bit) • 173.2 MiB zip (181637139 bytes) • Standalone .exe • Direct3D 12 + Vulkan • Controller support</p>
-    <p class="note">SHA-256: <code>5bf324dbdee8d090085edfa3ba560d6bbf72a93de532363a1955031ec713f8ac</code></p>
+    <p class="meta">Windows 10/11 (64-bit) • 168.2 MiB zip (176338023 bytes) • Standalone .exe • Direct3D 12 + Vulkan • Controller support</p>
+    <p class="note">SHA-256: <code>2132cc0a06a28c435a1abccb71de78be9f1e6fade7ae58d4d148b470c4e01152</code></p>
   </section>
 
   <section class="panel" id="screenshots">
@@ -66,6 +66,7 @@
   <section class="panel" id="changelog">
     <h2>Changelog</h2>
     <div class="changelog">
+      <article class="change"><h3>v0.6.9</h3><p>Bug-fix and polish pass: cleared the HAB exterior doorway across &plusmn;0.9 m offsets with zero corner wedging; wired Fleet Roster <b>[N]</b> left-click orders (MINE LOOP, GUARD, ESCORT, IDLE) to the live robot task queue API; unified Starter HAB interior detection so exterior exits and entries run a single airlock cycle and Refinery&rarr;HAB tunnel returns trigger zero cycles; smooth twilight across dusk with no brightness step at 0.80; Next-Step Hints now prioritize crafting, power, robots, Kit Bench, and Nuclear Reactor ahead of an idle Lab; fixed inverted rock normals and removed the dark patch beside the crashed ship hull; added <b>View in Codex</b> links to disabled reasons in Build, Research, and Terraforming Tower panels; balanced HAB floor brightness; and upgraded close-range terrain UDN detail normals and horizon-to-zenith Mars sky variation.</p></article>
       <article class="change"><h3>v0.6.8</h3><p>Bug-fix and polish pass: walking from the HAB center through docked tunnels at &plusmn;0.9 m offsets no longer snags or starts false exterior airlock cycles, and exterior doorways are clear; removed the dark slab in the Research Lab, fixed starboard wing shading, reshaped the fallen port wing debris and removed the black patch under the hull; brighter HAB floor and interior fill lights; smooth twilight with no brightness step at dusk; a longer Next-Step Hint chain through Workshop crafting, power expansion, robot crews, the Kit Bench and a Nuclear Reactor; airlocks now play a cycle sound, close their hatches during the cycle, lock movement while cycling, and offer <b>[X]</b> Emergency Blow-Down (-6% suit O&#8322;); Terraforming Towers thicken the air over several sols with visible stages (Unbreathable, Thin, Marginal, Breathable with Mask, Breathable) and Research Certification gates; Kit Bench loadout presets; Battery Upgrade rows scroll cleanly at 130% UI scale; and close-range terrain detail, pebble scatter and distance dust haze.</p></article>
       <article class="change"><h3>v0.6.7</h3><p>Unified modern dark-glass UI across all menus with a live UI Scale slider, consistent navigation bar, smooth animations, real scrollbars, and tooltips; context-aware Next-Step Hint card on the left HUD (dismissible, rate-limited, and toggleable in Settings); unified Crafting Codex [C] with search, clickable drill-down from any building down to raw ore rocks, and a live pinned HUD shopping list; timed Workshop Fabrication Queue with multi-run batches and COLLECT button; plus night power-budget warnings, Fleet Roster HUD clamping, and [E] on Battery Banks to open upgrades directly.</p></article>
       <article class="change"><h3>v0.6.5</h3><p>Long 16-minute sols with 80% daylight and 20% night, open doorways on both sides of connected buildings with auto-relocated consoles, indoor station requirements for the Refinery, Workshop, and Research Lab, a starter humanoid robot you command in [U], a new alien predator called the Rift Stalker, plus major QA fixes: Starter HAB solar generation, working Automated Drill Rigs and O₂/Power Relay Posts, outdoor suit CO₂ scrubbing, robot obstacle avoidance, rock depletion, tool-tier rules, and IDLE-by-default orders, rescaled survival drains, exhaustion effects at 0% Rest, scrollable menus, brighter nights and glowing windows, and wired Mining skill and Rover role bonuses.</p></article>
@@ -76,6 +77,22 @@
   </section>
 
   
+  <section class="panel" id="whats-new-069">
+    <p class="eyebrow">RELEASE NOTES • v0.6.9</p>
+    <h2>What's New in SOLFALL v0.6.9</h2>
+    <ul class="steps">
+      <li><b>Clear HAB Exterior Doorway:</b> Removed the concave jamb-to-wall corner pocket so walking straight out (or at an angle) clears the full doorway across &plusmn;0.9 m offsets.</li>
+      <li><b>Fleet Roster Order Bar Fixed:</b> Left-clicking MINE LOOP, GUARD, ESCORT, or IDLE in the floating Fleet Roster <b>[N]</b> now dispatches directly to VANGUARD-1 and your humanoid crews.</li>
+      <li><b>Single Airlock Cycle &amp; Seamless Tunnel Return:</b> Unified Starter HAB interior detection so exterior exits and entries run exactly one airlock cycle, and walking back from the Refinery to the HAB through pressurized tunnels triggers zero false cycles.</li>
+      <li><b>Smooth Dusk Twilight:</b> Replaced the kinked sunset ramp with a continuous time-eased twilight transition across sol_time 0.775–0.835 with no brightness step at 0.80.</li>
+      <li><b>Smarter Next-Step Hints:</b> Workshop crafting, power expansion, robot crews, Kit Bench, and Nuclear Reactor hints now outrank an idle Research Lab.</li>
+      <li><b>Ship Hull &amp; Terrain Rock Normals:</b> Fixed inverted procedural rock normals and excluded scatter slabs from the crashed ship footprint, removing the dark patch beside the hull and dark rock silhouettes on the terrain.</li>
+      <li><b>Codex Links on Disabled Reasons:</b> Added <b>View in Codex</b> buttons to locked and short-material states in Build <b>[B]</b>, Research <b>[J]</b>, and Terraforming Tower panels.</li>
+      <li><b>Balanced HAB Floor &amp; iGPU Visuals:</b> Natural HAB floor brightness, UDN close-range terrain detail normals with micro-grit, and richer horizon-to-zenith Mars sky depth.</li>
+    </ul>
+    <p class="meta">ZIP SHA-256: <code>2132cc0a06a28c435a1abccb71de78be9f1e6fade7ae58d4d148b470c4e01152</code> • Size: 176338023 bytes (~168.2 MiB)</p>
+  </section>
+
   <section class="panel" id="whats-new-068">
     <p class="eyebrow">RELEASE NOTES • v0.6.8</p>
     <h2>What's New in SOLFALL v0.6.8</h2>
@@ -89,7 +106,7 @@
       <li><b>Kit Bench Loadout Presets:</b> Save, load, and rename 3 named presets per chassis, with Codex links on locked modules and duplicate/chassis checks.</li>
       <li><b>UI &amp; Terrain Detail:</b> Battery Upgrade rows scroll cleanly at 130% UI scale; close-range terrain detail normals, close pebble scatter, and subtle distance dust haze.</li>
     </ul>
-    <p class="meta">ZIP SHA-256: <code>5bf324dbdee8d090085edfa3ba560d6bbf72a93de532363a1955031ec713f8ac</code> • Size: 181637139 bytes (~173.2 MiB)</p>
+    <p class="meta">ZIP SHA-256: <code>2132cc0a06a28c435a1abccb71de78be9f1e6fade7ae58d4d148b470c4e01152</code> • Size: 176338023 bytes (~168.2 MiB)</p>
   </section>
 
   <section class="panel" id="whats-new-065">
@@ -104,7 +121,7 @@
       <li><b>Research Prerequisites &amp; Battery Upgrades (Mk I–V):</b> Every blueprint in <b>[J]</b> shows green ✔ / red ✖ prerequisites. Research Battery Storage Mk II–V in the Lab to upgrade your Starter HAB Battery and Battery Banks up to 2,600 kW·s with glowing cell racks and thermal fins.</li>
       <li><b>Martian Visual Realism &amp; Crashed Ship Wings:</b> Butterscotch Martian sky, blue-white low-sun sunset halo, Phobos &amp; Deimos at night, swept starboard ship wing &amp; sheared port debris, instanced rock scatter with LODs, persistent footprints &amp; rover tracks, subtle god rays, distant dust devil, corridor wayfinding signs, and spatial predator audio cues.</li>
     </ul>
-    <p class="meta">ZIP SHA-256: <code>5bf324dbdee8d090085edfa3ba560d6bbf72a93de532363a1955031ec713f8ac</code> • Size: 181637139 bytes (~173.2 MiB)</p>
+    <p class="meta">ZIP SHA-256: <code>2132cc0a06a28c435a1abccb71de78be9f1e6fade7ae58d4d148b470c4e01152</code> • Size: 176338023 bytes (~168.2 MiB)</p>
   </section>
 
   <footer>

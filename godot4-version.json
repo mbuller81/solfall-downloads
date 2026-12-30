@@ -1,10 +1,10 @@
 {
-  "version": "0.6.8",
-  "tag": "v0.6.8-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.8-godot4/SOLFALL-Godot4-0.6.8-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.8-godot4/SOLFALL-Godot4-0.6.8-win64.zip",
-  "sha256": "5bf324dbdee8d090085edfa3ba560d6bbf72a93de532363a1955031ec713f8ac",
-  "size_bytes": 181637139,
-  "notes": "Bug-fix and polish pass: tunnel walking from the HAB center at +/-0.9 m offsets no longer snags or triggers false exterior airlock cycles, and exterior doorways are clear; removed the dark Lab slab, fixed starboard wing shading, reshaped the port wing debris (no dark triangle) and removed the black patch under the hull; brighter HAB floor and interior fill lights; smooth twilight with no dusk brightness step; longer Next-Step Hint chain through Workshop crafting, power expansion, robot crews, the Kit Bench and a Nuclear Reactor before Terraforming Mk II-III; airlock cycle sound, hatches that close during the cycle, movement lock while cycling and [X] Emergency Blow-Down (-6% suit O2); Terraforming Towers thicken the air over several sols with visible stages (Unbreathable, Thin, Marginal, Breathable with Mask, Breathable) and Research Certification gates (Lv II for Mk II, Lv IV for Mk III); Kit Bench loadout presets (3 per chassis) with duplicate/chassis validation and Codex links; Battery Upgrade rows scroll cleanly at 130% UI scale; close-range terrain detail normals, pebble scatter and distance dust haze.",
+  "version": "0.6.9",
+  "tag": "v0.6.9-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.9-godot4/SOLFALL-Godot4-0.6.9-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.9-godot4/SOLFALL-Godot4-0.6.9-win64.zip",
+  "sha256": "2132cc0a06a28c435a1abccb71de78be9f1e6fade7ae58d4d148b470c4e01152",
+  "size_bytes": 176338023,
+  "notes": "Bug-fix and polish pass: cleared the HAB exterior doorway across +/-0.9 m offsets with no jamb-to-wall corner wedging; wired Fleet Roster [N] left-click orders (MINE LOOP, GUARD, ESCORT, IDLE) to the live robot task queue API so VANGUARD-1 and crews respond immediately; unified Starter HAB interior detection so exterior exits and entries run exactly one airlock cycle (no double cycle) and walking back from the Refinery to the HAB through pressurized tunnels triggers zero false cycles; smooth time-eased twilight across dusk (0.775-0.835) with no brightness step at 0.80; Next-Step Hints now prioritize Workshop crafting, power expansion, robot crews, Kit Bench, and Nuclear Reactor ahead of an idle Research Lab; fixed inverted procedural rock normals and excluded scatter rocks from the crashed ship footprint, removing the dark patch beside the hull; added View in Codex links to disabled states in Build, Research, and Terraforming Tower panels; balanced HAB floor luminance (~86 mean); upgraded close-range terrain with UDN detail normals and micro-grit, plus richer horizon-to-zenith Mars sky variation.",
   "released": "2026-12-30"
 }
