@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SOLFALL — How to Play</title>
-  <meta name="description" content="How to install, survive, mine, build, and finish a SOLFALL colony on Mars." />
+  <meta name="description" content="Field manual for SOLFALL on Windows: install, controls, survival, mining, building, research, robots, and saving." />
   <link rel="icon" href="favicon.ico" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -15,387 +15,173 @@
       <a href="index.html">Download</a>
       <a href="how-to-play.html" aria-current="page">How to Play</a>
     </nav>
-    <div class="ver">v0.4.1</div>
+    <div class="ver">v0.6.3</div>
   </header>
 
   <div class="howto-hero" style="background-image: linear-gradient(180deg, rgba(12,8,7,0.35), rgba(12,8,7,0.9)), url('assets/key-art.jpg');">
-    <p class="eyebrow">FIELD MANUAL • v0.4.1</p>
+    <p class="eyebrow">FIELD MANUAL • v0.6.3</p>
     <h1>How to Play</h1>
-    <p>Crash-land in the Jezero Sector, keep the suit alive, and build a pressurized colony you can walk inside. This guide is generated from the current game data.</p>
+    <p>Crash-land in the Jezero Sector, keep your suit alive, and build a pressurized colony you can walk inside. Press <b>F1</b> in game to open the built-in field reference.</p>
   </div>
 
   <div class="howto-layout">
     <aside class="toc">
       <b>On this page</b>
       <ol>
-        <li><a href="#howto-install">Install and launch</a></li>
-        <li><a href="#howto-first-sol">Your first sol</a></li>
-        <li><a href="#howto-controls">Controls</a></li>
-        <li><a href="#howto-hud">HUD and survival meters</a></li>
-        <li><a href="#howto-loop">Core loop</a></li>
-        <li><a href="#howto-mining">Active mining</a></li>
-        <li><a href="#howto-buildings">Buildings</a></li>
-        <li><a href="#howto-roles">Crew roles</a></li>
-        <li><a href="#howto-objectives">Objective chain</a></li>
-        <li><a href="#howto-hazards">Hazards</a></li>
-        <li><a href="#howto-relays">Relay posts and zones</a></li>
-        <li><a href="#howto-saving">Saving</a></li>
-        <li><a href="#howto-tips">Tips</a></li>
+        <li><a href="#install">Install and launch</a></li>
+        <li><a href="#controls">Controls</a></li>
+        <li><a href="#survival">Survival basics</a></li>
+        <li><a href="#mining">Mining and refining</a></li>
+        <li><a href="#building">Building</a></li>
+        <li><a href="#research">Research and skills</a></li>
+        <li><a href="#fleet">Robots and the [U] fleet</a></li>
+        <li><a href="#saving">Saving</a></li>
+        <li><a href="#daynight">Day, night, and solar flares</a></li>
       </ol>
     </aside>
 
     <main class="howto-main">
-      <section id="howto-install">
+      <section id="install">
         <h2>Install and launch</h2>
         <ol>
-          <li>Download the Windows zip from the <a href="index.html">download page</a> and unzip it.</li>
-          <li>Double-click <b>Install SOLFALL.bat</b>. If Windows SmartScreen appears, click <b>More info</b>, then <b>Run anyway</b>.</li>
-          <li>Play from the SOLFALL desktop or Start menu shortcut. The launcher opens Microsoft Edge in app mode.</li>
+          <li>Download <b>SOLFALL-Godot4-0.6.3-win64.zip</b> from the <a href="index.html">download page</a>.</li>
+          <li>Right-click the zip, choose <b>Extract All</b>, and unzip it anywhere on your PC.</li>
+          <li>Open the unzipped folder and double-click <b>SOLFALL.exe</b>.</li>
+          <li>If Windows SmartScreen shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
         </ol>
-        <p>The installer needs no administrator rights. It copies the game to <code>%LOCALAPPDATA%\SOLFALL\game</code>. Each launch checks the published <code>version.json</code>. If a newer build is available, the launcher downloads the game-only zip, verifies SHA-256, and swaps the files into place. If the PC is offline or the update fails, the installed version still starts.</p>
-        <p>You can also unzip the game-only files and open <code>index.html</code> directly. The Windows shortcut is the supported path for automatic updates.</p>
+        <p>SOLFALL is a native Windows program and needs no installer. On the title screen, choose a crew role and select <b>Launch EVA Mission</b>, or <b>Continue Colony</b> to load your latest save.</p>
+        <p>The game checks for updates on launch. If a newer version is available, the title screen shows a <b>Download &amp; Update</b> button. It downloads the update, checks it, installs it, and restarts the game. Your saved colonies are kept.</p>
       </section>
 
-      <section id="howto-first-sol">
-        <h2>Your first sol</h2>
-        <figure class="howto-shot">
-          <img src="assets/01-ship-exterior-ramp.png" alt="Crashed starship HUD on Sol 1" />
-          <figcaption>The crashed starship at the start of a new expedition. Walk the rear ramp, salvage the cabin, then raise a shelter before night.</figcaption>
-        </figure>
-        <ol>
-          <li>Choose a crew role. A new expedition starts with 20 Food and 10 Water, then walk into the crashed ship through the open rear ramp and cockpit aisle. Press <b>E</b> on a salvage crate for extra supplies.</li>
-          <li>Press <b>B</b>, place an Emergency Shelter (8 Scrap), and walk in through the airlock. Sleep on the bunk with <b>E</b> to restore Rest and skip ahead in the sol.</li>
-          <li>Press <b>Q</b> to scan. Starter deposits of Regolith, Hematite, and Glacial Ice sit near the pad. Hold Left Click to mine, and watch for a glowing Rich Seam.</li>
-          <li>Mineable ore rocks are natural Martian geology: pitted stone with mineral veins inside the fractures. Hematite and Basaltite show rusty metallic veins, Regolith shows grey-blue silicate veins, Glacial Ice shows pale ice seams, Sulfarite shows yellow veins, Olivine shows green veins, and Aresite shows violet veins. Plain scenery rocks stay matte. As a deposit is mined, the rock cracks and shrinks.</li>
-          <li>Mining is a longer haul. Regolith drops 10 raw ore per cycle and Hematite drops 8. The first Solar Array, Refinery, and Starter Grow Tray stay reachable in the opening trips. Greenhouse, Rover, Mining Drill, Mining Laser, Reactor, and Comm Tower take several mining runs.</li>
-          <li>Crash debris around the wreck and along the crash trail, plus rare sealed supply caches farther out, can be picked up with <b>E</b>. Press <b>Q</b> to mark them. Each gives 1–3 Ferrite, Silicate, Scrap, or occasionally a Plate or Glass Panel. Some debris and caches also hold 2–3 Food rations and 1–2 Water. Within about 300 m of the wreck the total is enough to bootstrap one Refinery, not to replace refining. Collected salvage does not respawn. Existing saves receive any salvage not yet collected.</li>
-          <li>Build a Solar Array, then MOXIE O₂, a CO₂ Scrubber, and a Thermal Regulator.</li>
-          <li>Build a Refinery and Workshop. Unload ore, refine it with <b>Tab</b>, and craft Metal Plates or Structural Beams.</li>
-          <li>For renewable food before Research, build a <b>Starter Grow Tray</b> (Build menu, Food). It costs 4 Ferrite and 4 Silicate, draws 1 kW, and slowly turns Water into Food. A Greenhouse is the later upgrade.</li>
-          <li>Keep an eye on O₂. If the visor warns of critical oxygen, return to a powered pressurized building, the rover cabin, or an active relay post.</li>
-        </ol>
-        <p>The first ~1.5 sols near the landing site stay peaceful so you can raise shelter and life support. A sol lasts 180 seconds of real time. Daylight lasts about 70% of each sol, with a smooth sunrise and sunset. Night is the remaining 30%. Solar arrays follow that same daylight curve.</p>
-      </section>
-
-      <section id="howto-controls">
+      <section id="controls">
         <h2>Controls</h2>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Action</th><th>Input</th></tr></thead>
+            <thead><tr><th>Action</th><th>Keyboard / mouse</th><th>Controller</th></tr></thead>
             <tbody>
-              <tr><td>Move</td><td>WASD or Arrow Up / Down. A/D strafe. Look still works while these keys are held.</td></tr>
-              <tr><td>Keyboard turning</td><td><b>← / → Arrow Keys</b> turn the view with a smooth ease-in and ease-out. No touchpad required.</td></tr>
-              <tr><td>Touchpad / mouse look</td><td>Click the screen for pointer lock, then swipe the touchpad or move the mouse. Touchpad mode is on by default and smooths bursty laptop deltas.</td></tr>
-              <tr><td>Simple Look</td><td>Pause menu → Look Mode → Simple (Hold Right-Click).</td></tr>
-              <tr><td>Touchpad mode / sensitivity / acceleration</td><td>Pause menu. Touchpad mode uses its own sensitivity slider and a mild acceleration curve. Mouse Smoothing stays optional and defaults to OFF.</td></tr>
-              <tr><td>Level view</td><td><b>C</b></td></tr>
-              <tr><td>Sprint / Jump</td><td>Shift toggles sprint. Space jumps. Sprint needs Rest above 8.</td></tr>
-              <tr><td>Mine / use tool</td><td>Hold Left Click while slot 1 is active.</td></tr>
-              <tr><td>Critical pulse</td><td><b>E</b> during the golden mining window.</td></tr>
-              <tr><td>Interact / salvage / sleep</td><td><b>E</b></td></tr>
-              <tr><td>Survey scanner</td><td><b>Q</b> (72 m base range; 140 m with Deep Survey Scanner).</td></tr>
-              <tr><td>Build mode</td><td><b>B</b>. <b>R</b> rotates. Scroll or [ ] cycles unlocked buildings. Esc leaves build mode. Locked buildings stay visible but dimmed, with <b>Unlock in [J] Research</b>. Placed buildings get a level foundation, so a slope does not leave a gap under the downhill side.</td></tr>
-              <tr><td>Move building</td><td>Look at a placed building, or stand inside it, and press <b>M</b>. In Build mode, <b>M</b> also lifts the building you are looking at. Walk to the new spot, <b>R</b> rotates, left click places it. Esc or right click cancels and returns it. Fuel, power, queues, and other building state stay with it.</td></tr>
-              <tr><td>Pack up building</td><td>Look at a placed building and <b>hold V</b>. A full refund of its build cost is returned. <b>X</b> always repairs the suit.</td></tr>
-              <tr><td>Cargo, refine, craft, logs</td><td><b>Tab</b> or <b>I</b></td></tr>
-              <tr><td>Research / Skills</td><td><b>J</b> / <b>K</b></td></tr>
-              <tr><td>Mars Rover</td><td><b>F</b> to board or exit after the rover is crafted.</td></tr>
-              <tr><td>Helmet lamp</td><td><b>L</b></td></tr>
-              <tr><td>Drink / Eat / Repair suit</td><td><b>H</b> / <b>G</b> / <b>X</b> (repair costs 2 Ferrite). Packing a building uses <b>Hold V</b>, so suit repair never starts a pack-up.</td></tr>
-              <tr><td>Tool / Weapon</td><td><b>1</b> tool, <b>2</b> weapon after a weapon is crafted.</td></tr>
-              <tr><td>Graphics quality</td><td>Pause menu → Low, Medium, High, or Ultra. Medium is the default.</td></tr>
-              <tr><td>Pause</td><td><b>Esc</b></td></tr>
-              <tr><td>Save Game</td><td>Pause menu → <b>Save Game</b>, or press <b>F5</b>. A toast confirms <b>Game saved</b>.</td></tr>
-              <tr><td>Load Game</td><td>Title screen or pause menu. Lists the manual save and sol autosaves.</td></tr>
+              <tr><td>Move</td><td><b>W A S D</b> or <b>Arrow Keys</b></td><td>Left stick</td></tr>
+              <tr><td>Look</td><td>Mouse or touchpad</td><td>Right stick</td></tr>
+              <tr><td>Sprint</td><td><b>Shift</b></td><td>Left stick click</td></tr>
+              <tr><td>Jump</td><td><b>Space</b></td><td>A</td></tr>
+              <tr><td>Mine / fire</td><td><b>Left Click</b></td><td>Right trigger</td></tr>
+              <tr><td>Interact, unload ore, enter or exit the rover</td><td><b>E</b></td><td>X</td></tr>
+              <tr><td>Helmet lamp</td><td><b>L</b></td><td>Y</td></tr>
+              <tr><td>Pause menu</td><td><b>Esc</b></td><td>Start</td></tr>
             </tbody>
           </table>
         </div>
-        <p>A gamepad is also supported: left stick moves, right stick looks, A interacts, and the right trigger mines.</p>
-      </section>
-
-      <section id="howto-hud">
-        <h2>HUD and survival meters</h2>
-        <figure class="howto-shot">
-          <img src="assets/03-habitat-interior-bed-computers.png" alt="Habitat interior with bunks and survival HUD" />
-          <figcaption>Pressurized habitat HUD: meters, ore hold, objectives, and the bunk prompt.</figcaption>
-        </figure>
-        <figure class="howto-shot">
-          <img src="assets/03b-habitat-computers.png" alt="Habitat telemetry monitors, keyboard, and chair" />
-          <figcaption>Habitat telemetry desk with dual monitors, keyboard, and chair.</figcaption>
-        </figure>
-        <p>New expeditions start with Health, Oxygen, and Suit Power. Later meters unlock as you complete objectives, stay out after dark, take suit damage, or see a flare warning.</p>
+        <h3>Keyboard shortcuts</h3>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Meter</th><th>What it does</th><th>How to refill or reduce it</th></tr></thead>
+            <thead><tr><th>Key</th><th>What it does</th></tr></thead>
             <tbody>
-              <tr><td>Health</td><td>Hits 0 and the expedition ends. Critical O₂, CO₂, water, food, cold, or radiation drains HP.</td><td>Eat food (+10 HP), sleep in a bunk (+30 HP), or use a powered Medbay.</td></tr>
-              <tr><td>Oxygen</td><td>Drains outside at 0.406/s, or inside an unpowered pressurized room at 0.156/s. Suit damage below 50% increases the leak.</td><td>Stand in a powered pressurized building, a powered MOXIE within 12 m, the rover cabin, or within 16 m of an active relay. Refill rate is 24/s.</td></tr>
-              <tr><td>Suit Power</td><td>Runs the suit heater. The helmet lamp adds extra drain. At 0 power in the cold, body temperature falls.</td><td>Heated pressurized buildings, the rover, or an active relay restore power.</td></tr>
-              <tr><td>Water</td><td>Unlocks after the first objective. Drains at 0.20/s. A powered Water Recycler halves personal drain.</td><td>Press <b>H</b> to drink. A Galley makes each drink 40% more effective. Refine Glacial Ice or build a Water Extractor.</td></tr>
-              <tr><td>Food</td><td>Unlocks with Water. Drains at 0.10/s.</td><td>Press <b>G</b> to eat. Salvage rations, build a Starter Grow Tray from the Build menu, or grow Food in a Greenhouse. A Galley also boosts meals by 40%.</td></tr>
-              <tr><td>Rest</td><td>Drains over time. Low Rest slows walking and blocks sprint.</td><td>Sleep in a bunk with <b>E</b>. Rest returns to 100.</td></tr>
-              <tr><td>Temperature</td><td>Nights drop toward -92°C. Daytime air is about -22°C.</td><td>Keep suit power up. A powered Thermal Regulator heats pressurized buildings to 21°C.</td></tr>
-              <tr><td>CO₂</td><td>Builds up outside and in unscrubbed air. High CO₂ drains Health.</td><td>A powered CO₂ Scrubber clears pressurized habitats. Inside powered habitats without a scrubber, CO₂ still falls slowly.</td></tr>
-              <tr><td>Suit integrity</td><td>Hits and hazards damage the suit. Below 50%, oxygen leaks faster.</td><td>Press <b>X</b> and spend 2 Ferrite. Systems Engineers repair 30% more.</td></tr>
-              <tr><td>Radiation</td><td>Ambient dose is 0.9/min. A solar flare raises that to 26/min.</td><td>Enter a building with radiation shielding. The Radiation Storm Shelter blocks 100%. A powered Medbay purges dose. The rover shields 55%.</td></tr>
+              <tr><td><b>1</b></td><td>Put away the weapon and return to your mining tool.</td></tr>
+              <tr><td><b>2</b></td><td>Equip the Emergency Arc Pistol, or a plasma weapon you have crafted.</td></tr>
+              <tr><td><b>Q</b></td><td>Survey scan. Marks nearby ore, blueprint canisters, and salvage for 8 seconds. Base range is 70 m.</td></tr>
+              <tr><td><b>B</b></td><td>Open or close the Build menu.</td></tr>
+              <tr><td><b>R</b> or <b>J</b></td><td>Open or close the Research menu.</td></tr>
+              <tr><td><b>Tab</b></td><td>Open or close Cargo, which also holds the Refinery, Parts, Fabricator, and Drones &amp; Robots tabs.</td></tr>
+              <tr><td><b>U</b></td><td>Open or close the fleet panel for drones and humanoid robots.</td></tr>
+              <tr><td><b>K</b></td><td>Open or close Skills.</td></tr>
+              <tr><td><b>F1</b></td><td>Open or close the in-game How to Play.</td></tr>
+              <tr><td><b>X</b></td><td>Repair your suit.</td></tr>
+              <tr><td><b>M</b></td><td>Move the building you are looking at.</td></tr>
+              <tr><td><b>Hold V</b></td><td>Pack up the building you are looking at.</td></tr>
+              <tr><td><b>F5</b></td><td>Quick-save.</td></tr>
+              <tr><td><b>F9</b></td><td>Load the quick-save.</td></tr>
             </tbody>
           </table>
         </div>
-        <p>The top bar shows sol and clock, weather, colony power and battery, distance zone, and a pressurized / relay badge. The ore hold starts at 12 m³. Cargo Pods raise it to 22 m³, and a Cargo Trailer to 36 m³.</p>
+        <p>While placing a building: <b>Left Click</b> or <b>Enter</b> places it, <b>R</b> rotates the preview by 15°, and <b>Right Click</b>, <b>Esc</b>, or <b>B</b> cancels. In the Build or Research menu, <b>Enter</b> confirms the selected item.</p>
       </section>
 
-      <section id="howto-loop">
-        <h2>Core loop</h2>
+      <section id="survival">
+        <h2>Survival basics</h2>
+        <p>A new colony starts with <b>20 Food Rations</b> and <b>10 Water</b> in storage. Choose one of six crew roles: Geologist, Systems Engineer, Astro-Botanist, Flight Medic, Shuttle Pilot, or Security Officer. Each role has its own bonuses and one drawback.</p>
+        <ul>
+          <li><b>Oxygen.</b> Outside, your suit oxygen drains. It refills inside a powered pressurized building, inside an Emergency Shelter, or within 12 m of a powered O₂ Generator. If oxygen reaches zero, you lose health. A suit below 50% integrity leaks oxygen 65% faster.</li>
+          <li><b>CO₂.</b> CO₂ builds up unless you are inside a powered pressurized building. A powered CO₂ Scrubber clears it faster. At 85% or more, you lose health.</li>
+          <li><b>Food and Water.</b> Both meters drain over time. Open Cargo with <b>Tab</b> and use <b>Eat</b> or <b>Drink</b> to restore them from your stored rations and water. A Galley makes each ration or drink 40% more nourishing. If either meter reaches zero, you lose health.</li>
+          <li><b>Suit power and heat.</b> Suit power drains faster at night, and the helmet lamp uses extra power. A powered Thermal Regulator recharges suit power while you are inside. With no suit power, you move at 60% speed and your body temperature starts to fall. At 34 °C or lower, you lose health.</li>
+          <li><b>Suit integrity.</b> Press <b>X</b> to patch the suit for 2 Scrap or 1 Metal Plate.</li>
+          <li><b>Rest.</b> Press <b>E</b> on a bunk to sleep. Sleeping restores rest, health, oxygen, and suit power, uses 4 Food, and moves time ahead to the next morning.</li>
+          <li><b>Power.</b> Solar Arrays produce power in daylight and none at night. Battery Banks store power for the night, and the Nuclear Reactor produces steady power day and night. Each corridor between buildings draws 1.5 kW. If the grid goes offline, powered buildings stop working.</li>
+          <li><b>Radiation.</b> Being outdoors slowly adds radiation. Buildings block part of it, and the Radiation Storm Shelter blocks all of it.</li>
+        </ul>
+        <p>Walk up the ramp of your crashed ship and press <b>E</b> on the salvage crate for 12 Scrap, 6 Ferrite, 4 Silicate, and emergency rations and water.</p>
+      </section>
+
+      <section id="mining">
+        <h2>Mining and refining</h2>
         <ol>
-          <li><b>Survey and mine</b> finite deposits. Haul ore in the suit hold or the rover hold (60 m³).</li>
-          <li><b>Refine</b> raw ore and Glacial Ice at the walk-in Refinery into Ferrite, Silicate, Cuprite, Titanite, Iridium, and Water.</li>
-          <li><b>Research</b> blueprints at the Research Lab (<b>J</b>). Basic parts take about 25–40 seconds, mid-tier buildings and tools about 90–150 seconds, and high-tier tech about 4–6 minutes. Research keeps running while you play, and the HUD shows a progress bar. You can also recover blueprints from data cores, wrecks, and alien ruins. Uncollected blueprint pods glow electric blue and sit half-buried in the sand. Wrecks that still hold a blueprint have a glowing blue tech chest beside them.</li>
-          <li><b>Craft parts</b> at the Workshop: Metal Plates, Structural Beams, Glass Panels, then researched parts such as Pressure Seals, Circuit Boards, Motors, Battery Cells, and Focusing Lenses.</li>
-          <li><b>Tool progression</b> does not need wreck loot. The Hand Pick mines Tier 1 ore, including Basaltite for Cuprite. That Cuprite crafts Motors and Battery Cells, which unlock the Mining Drill. The Drill mines Olivine for Titanite. Focusing Lenses use Silicate, Titanite, and Cuprite, so the Mining Laser can be crafted before any Aresite is mined.</li>
-          <li><b>Build</b> with <b>B</b>, keep power and life support running, and push the objective chain to the Comm Tower.</li>
+          <li>Press <b>Q</b> to scan. Ore labels are color-coded and fade with distance.</li>
+          <li>Face an ore rock and use <b>Left Click</b> to swing your mining tool. The Hand Pickaxe mines Regolith, Hematite, Silicate Rock, Glacial Ice, and Basaltite. The Tier 2 Mining Drill also mines Sulfarite, Olivine, and Titanite, and the Tier 3 Mining Laser also mines Aresite.</li>
+          <li>Ore goes into your suit ore hold, which holds 120 units. Cargo upgrades raise this.</li>
+          <li>Carry ore to any base building and press <b>E</b> to unload it into base storage.</li>
+          <li>Build a Refinery, open <b>Tab</b>, and choose the <b>Refinery</b> tab. Each refine processes up to 10 ore into minerals. Glacial Ice refines into Water.</li>
         </ol>
-        <h3>Ores</h3>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Ore</th><th>Tool tier</th><th>Zone</th><th>Refines into</th></tr></thead>
-            <tbody>
-              <tr><td>Regolith</td><td>1</td><td>near</td><td>4 silicate, 1 ferrite</td></tr>
-              <tr><td>Hematite</td><td>1</td><td>near</td><td>6 ferrite, 1 silicate</td></tr>
-              <tr><td>Glacial Ice</td><td>1</td><td>near</td><td>5 water</td></tr>
-              <tr><td>Basaltite</td><td>1</td><td>mid</td><td>4 ferrite, 3 silicate, 2 cuprite</td></tr>
-              <tr><td>Sulfarite</td><td>2</td><td>mid</td><td>6 cuprite, 2 silicate</td></tr>
-              <tr><td>Olivine</td><td>2</td><td>far</td><td>3 silicate, 4 titanite, 1 cuprite</td></tr>
-              <tr><td>Aresite</td><td>3</td><td>far</td><td>3 titanite, 4 iridium</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <h3>Tools</h3>
+        <p>Use the Fabricator Workshop and the <b>Parts</b> tab in <b>Tab</b> to turn minerals into parts such as Metal Plates, Structural Beams, and Glass Panels. Some parts need a researched blueprint first.</p>
+      </section>
+
+      <section id="building">
+        <h2>Building</h2>
         <ul>
-          <li><b>Hand Pick</b> — cycle 2.8s, yield ×1, range 6.5 m, mines up to tier 1.</li>
-          <li><b>Mining Drill</b> — cycle 2.2s, yield ×1.6, range 8 m, mines up to tier 2.</li>
-          <li><b>Mining Laser</b> — cycle 1.7s, yield ×2.4, range 14 m, mines up to tier 3.</li>
+          <li>Press <b>B</b>, pick a building, and place it with <b>Left Click</b>. Each build card shows its material cost. Buildings that need a blueprint stay locked until you research it.</li>
+          <li>The Emergency Shelter costs 8 Scrap. It is pressurized, has a bunk, and refills oxygen.</li>
+          <li>Foundations level themselves on slopes.</li>
+          <li>Pressurized buildings within 14 m of each other connect automatically with walkable pressurized corridors.</li>
+          <li>Look at a building and press <b>M</b> to move it. Look at a building and hold <b>V</b> to pack it up for a full refund of its materials.</li>
+          <li>Early priorities are power (Solar Array), life support (O₂ Generator, CO₂ Scrubber, Thermal Regulator), a Refinery, a Fabricator Workshop, and a Research Lab.</li>
+          <li>For food, the Starter Grow Tray grows Food from day one while it has water and power. The Greenhouse grows more later.</li>
         </ul>
       </section>
 
-      <section id="howto-mining">
-        <h2>Active mining</h2>
+      <section id="research">
+        <h2>Research and skills</h2>
         <ul>
-          <li>Press <b>Q</b> to ping deposits and reveal glowing <b>Rich Seams</b>. Mining a seam grants +50% yield.</li>
-          <li>Hold Left Click to run a timed cycle. Between 72% and 95% of the cycle, a golden window opens. Press <b>E</b> for a <b>Critical Pulse</b> (+45% yield).</li>
-          <li>The Mining Laser builds heat while firing (faster off-seam). At 100 heat it overheats and the cycle resets. Pause briefly to vent heat.</li>
-        </ul>
-        <figure class="howto-shot">
-          <img src="assets/04-eva-laser-lamp-ore.png" alt="Mining laser and helmet lamp on a mineral-vein ore rock" />
-          <figcaption>Mining a mineral-vein ore rock with the laser and helmet lamp. The rock face stays readable.</figcaption>
-        </figure>
-        <ul>
-          <li>If the hold is full, return to the Shelter, Storage, or Refinery and unload.</li>
-          <li>A Rover Mounted Drill lets you mine while driving. Hold Left Click inside the rover.</li>
+          <li>Build a Research Lab, then press <b>R</b> or <b>J</b> to open Research. Research costs materials and runs in real time in the background.</li>
+          <li>Research comes in three tiers: Basic takes 28–40 s, Mid takes 90–150 s, and High takes 260–360 s. To start a Mid or High tier project, you must first finish at least one project from the tier below.</li>
+          <li>Only one project runs at a time. You can cancel it for a full material refund.</li>
+          <li>Glowing blueprint canisters found out in the field can unlock a blueprint directly when you pick them up with <b>E</b>.</li>
+          <li>You earn XP from actions such as refining and from placing each building type for the first time. Each level gives 1 skill point. Press <b>K</b> to spend points on Mining, Engineering, Survival, Combat, or Botany, each up to level 5.</li>
         </ul>
       </section>
 
-      <section id="howto-buildings">
-        <h2>Buildings</h2>
-        <p>Walk-in buildings use an airlock. Each hub has a distinct silhouette, color-coded trim, and an illuminated module sign above the airlock, such as HAB, REF, LAB, FAB, BIO, and PWR. Nearby walkable hubs grow a pressurized connecting tunnel. A placed Pressurized Corridor draws 1 kW. Exterior walls are solid. Build mode blocks placements that overlap you or existing colliders.</p>
-        <figure class="howto-shot">
-          <img src="assets/02-habitat-hub-tunnel.png" alt="Habitat and lab hubs connected by a pressurized tunnel" />
-          <figcaption>HAB and LAB hubs with navy and cyan trim, illuminated signs, and a connecting tunnel.</figcaption>
-        </figure>
-        <figure class="howto-shot">
-          <img src="assets/07-hub-signs-refinery-lab.png" alt="Refinery, fabricator, greenhouse, and power hubs" />
-          <figcaption>REF hoppers and stacks, FAB gantry, BIO grow dome, and PWR capacitor bank.</figcaption>
-        </figure>
-        <figure class="howto-shot">
-          <img src="assets/06-holographic-blueprint.png" alt="Holographic greenhouse blueprint preview" />
-          <figcaption>Build mode shows a holographic preview. Green means the placement is valid.</figcaption>
-        </figure>
-        
-        <h3>Habitation</h3>
+      <section id="fleet">
+        <h2>Robots and the [U] fleet</h2>
         <ul>
-          <li><b>Emergency Shelter</b> — Walk-in pressurized shelter with bunk (E to sleep), O₂ console &amp; cargo locker. Cost: 8 scrap. Power: 0 kW.</li>
-          <li><b>Pressurized Corridor</b> — Modular pressurized glass-and-steel hallway. Draws 1 kW to keep the tunnel seals and lights running. Cost: 4 plate, 2 glass. Power: -1 kW.</li>
-          <li><b>Radiation Storm Shelter</b> — Regolith-bermed walk-in bunker. Blocks 100% of lethal Solar Flare radiation. Cost: 5 plate, 4 beam, 21 silicate. Blueprint: rad_shelter. Power: -1 kW.</li>
-          <li><b>Medbay</b> — Walk-in autodoc medical bay. Rapidly heals Health &amp; purges accumulated Radiation. Cost: 5 plate, 4 glass, 4 circuit, 2 seal. Blueprint: medbay. Power: -2 kW.</li>
-          <li><b>Galley / Kitchen</b> — Walk-in nutrition bay. Makes Food &amp; Water +40% more nourishing. Cost: 4 plate, 4 beam, 2 seal. Blueprint: galley. Power: -1 kW.</li>
-          <li><b>Habitat Module</b> — Spacious pressurized quarters with panoramic viewport, bunks &amp; lounge. Cost: 7 plate, 5 beam, 4 glass, 4 seal. Blueprint: habitat. Power: -1 kW.</li>
-        </ul>
-
-        <h3>Life Support</h3>
-        <ul>
-          <li><b>MOXIE O₂ Generator</b> — Converts Martian CO₂ into breathable O₂. Refills suit within 12 m &amp; supplies base. Cost: 8 ferrite, 6 silicate. Power: -2 kW.</li>
-          <li><b>CO₂ Scrubber</b> — Removes toxic CO₂ buildup inside all pressurized habitats and suit refills. Cost: 6 ferrite, 6 silicate. Power: -1 kW.</li>
-          <li><b>Thermal Regulator</b> — Heats pressurized buildings to 21°C against -90°C Martian nights. Saves suit power. Cost: 7 ferrite, 5 silicate. Power: -2 kW.</li>
-          <li><b>O₂/Power Relay Post</b> — Extends a lifeline 55 m from base (or another Relay). Refills suit O₂ &amp; Power within 16 m! Cost: 5 ferrite, 4 silicate. Power: -1 kW.</li>
-          <li><b>Water Extractor</b> — Drills subsurface permafrost and automatically purifies Water into base storage. Cost: 4 plate, 2 motor, 7 ferrite. Blueprint: extractor. Power: -2 kW.</li>
-          <li><b>Water Recycler</b> — Closed-loop filtration cuts base &amp; personal Water consumption by 50%. Cost: 4 plate, 4 seal, 2 circuit. Blueprint: recycler. Power: -1 kW.</li>
-        </ul>
-
-        <h3>Food</h3>
-        <ul>
-          <li><b>Starter Grow Tray</b> — Compact hydroponic tray with a grow light. Uses a little Water to slowly grow Food. About 38% of a Greenhouse. Cost: 4 ferrite, 4 silicate. Power: -1 kW.</li>
-          <li><b>Greenhouse</b> — Walk-in hydroponic glass dome. Grows fresh Food automatically from Water &amp; power. Cost: 4 beam, 7 glass, 4 seal. Blueprint: greenhouse. Power: -2 kW.</li>
-        </ul>
-
-        <h3>Power</h3>
-        <ul>
-          <li><b>Solar Array</b> — Generates +8 kW in sunlight. Drops to 25% in dust storms and 0 kW at night. Cost: 6 ferrite, 5 silicate. Power: +8 kW.</li>
-          <li><b>Battery Bank</b> — Stores +80 kWh to keep life support &amp; heaters running through Martian nights. Cost: 4 plate, 4 bat_cell. Blueprint: battery. Power: 0 kW.</li>
-          <li><b>Nuclear Reactor</b> — Kilopower-style compact fission reactor. Steady +24 kW day, night &amp; during dust storms! Cost: 7 plate, 5 beam, 5 circuit, 4 iridium. Blueprint: reactor. Power: +24 kW.</li>
-        </ul>
-
-        <h3>Industry</h3>
-        <ul>
-          <li><b>Refinery</b> — Walk-in smelter &amp; ice purifier. Reprocesses raw ore into minerals &amp; Water. Cost: 10 ferrite, 8 silicate. Power: -3 kW.</li>
-          <li><b>Workshop</b> — Walk-in fabrication bay. Crafts Parts, upgraded Tools, Suit mods, Weapons &amp; Rover. Cost: 10 ferrite, 8 silicate. Power: -2 kW.</li>
-          <li><b>Storage Depot</b> — Pressurized cargo silos (+200 storage capacity). Quick-unloads your ore hold. Cost: 5 plate, 4 beam. Blueprint: storage. Power: 0 kW.</li>
-          <li><b>Automated Drill Rig</b> — Place within 10 m of an ore deposit to mine raw ore automatically into base storage. Cost: 5 beam, 4 motor, 4 circuit. Blueprint: rig. Power: -3 kW.</li>
-        </ul>
-
-        <h3>Science</h3>
-        <ul>
-          <li><b>Research Lab</b> — Walk-in science lab with hologram console. Researches blueprints for parts &amp; advanced tech. Cost: 10 ferrite, 8 silicate. Power: -2 kW.</li>
-        </ul>
-
-        <h3>Defense &amp; Vehicles</h3>
-        <ul>
-          <li><b>Defense Turret</b> — Automated laser turret that tracks and destroys rogue drones within 34 m. Cost: 4 plate, 2 motor, 4 circuit. Blueprint: turret. Power: -1 kW.</li>
-          <li><b>Rover Garage</b> — Covered vehicle bay for parking, recharging &amp; servicing your Mars Rover. Cost: 7 plate, 5 beam. Blueprint: rover. Power: -1 kW.</li>
-          <li><b>Landing Pad</b> — Reinforced launch &amp; recovery pad with perimeter beacons (future orbital spaceport hook). Cost: 11 plate, 7 beam, 4 circuit. Blueprint: landing_pad. Power: -1 kW.</li>
-        </ul>
-
-        <h3>Comms</h3>
-        <ul>
-          <li><b>Comm Tower</b> — Deep-space relay tower. Power it up to contact Earth and complete the colony milestone! Cost: 9 beam, 7 circuit, 4 lens, 7 titanite. Blueprint: comm. Power: -3 kW.</li>
+          <li>Press <b>U</b> to open the Autonomous Fleet panel. Drones and humanoid robots are fabricated at the Fabricator Workshop.</li>
+          <li>The Scout Drone and Mining Drone need the <b>Drone Bay &amp; Telemetry</b> research. The Vanguard MK-I Humanoid needs <b>Vanguard Humanoid Robotics</b>.</li>
+          <li>You start with bandwidth for 2 drones and 2 humanoid robots. Each Drone Bay adds 2 drone slots and 1 humanoid slot.</li>
+          <li>Each humanoid robot has a directive you set on its card: <b>Auto (Mine &amp; Defend)</b>, <b>Mine Only</b>, or <b>Guard / Fight</b>. You can also press <b>E</b> on a robot to cycle its directive.</li>
+          <li>Mining units haul ore back to base. The panel shows drone bandwidth, humanoid bays, and total ore hauled.</li>
         </ul>
       </section>
 
-      <section id="howto-roles">
-        <h2>Crew roles</h2>
-        <p>New Game asks for one crew background. Bonuses, starting skills, and the drawback stay for the expedition.</p>
-        <div class="role-cards">
-          <article class="role-card">
-            <h3>Geologist</h3>
-            <p>Core-sample specialist trained in planetary mineral surveys.</p>
-            <ul><li>+20% Mining ore yield</li><li>+25% Survey Scanner range</li><li>Starts with Mining Lv. 1</li></ul>
-            <p class="drawback">Drawback: -5% Weapon damage</p>
-          </article>
-          <article class="role-card">
-            <h3>Systems Engineer</h3>
-            <p>Habitat architect and field fabricator.</p>
-            <ul><li>-15% Building &amp; crafting costs</li><li>+30% Suit repair efficiency</li><li>Starts with Engineering Lv. 1 &amp; 2× Metal Plates</li></ul>
-            <p class="drawback">Drawback: -5% Sprint speed</p>
-          </article>
-          <article class="role-card">
-            <h3>Astro-Botanist</h3>
-            <p>Closed-loop hydroponics and Martian soil specialist.</p>
-            <ul><li>+35% Greenhouse food output</li><li>-20% Personal Food &amp; Water drain</li><li>Starts with Survival Lv. 1 &amp; extra Rations</li></ul>
-            <p class="drawback">Drawback: -10% Rover cargo hold</p>
-          </article>
-          <article class="role-card">
-            <h3>Flight Medic</h3>
-            <p>Aerospace trauma and radiation-medicine officer.</p>
-            <ul><li>+30% Radiation resistance</li><li>+50% Medbay healing &amp; rad purge</li><li>Passive HP regen indoors • Survival Lv. 1</li></ul>
-            <p class="drawback">Drawback: -5% Mining cycle speed</p>
-          </article>
-          <article class="role-card">
-            <h3>Shuttle Pilot</h3>
-            <p>Surface rover and orbital descent specialist.</p>
-            <ul><li>+20% Mars Rover speed &amp; handling</li><li>+25% Rover ore hold</li><li>Starts with Piloting Lv. 1 &amp; +1 Skill Point</li></ul>
-            <p class="drawback">Drawback: -5% Refinery yield</p>
-          </article>
-          <article class="role-card">
-            <h3>Security Officer</h3>
-            <p>Colonial perimeter defense and EVA combat veteran.</p>
-            <ul><li>+25% Weapon &amp; Turret damage</li><li>+25% Suit integrity durability</li><li>Starts with Weapons Lv. 1 &amp; +15 Max Health</li></ul>
-            <p class="drawback">Drawback: -5% Research speed</p>
-          </article>
-        </div>
-        <h3>Skills</h3>
-        <ul>
-          <li><b>Mining</b> — +8% ore yield and -4% cycle time per level. Max 5.</li>
-          <li><b>Engineering</b> — -5% building and crafting cost per level. Max 5.</li>
-          <li><b>Survival</b> — +10% O₂ capacity, -6% O₂/Water/Food drain &amp; -6% radiation per level. Max 5.</li>
-          <li><b>Refining</b> — +7% mineral yield from reprocessing per level. Max 5.</li>
-          <li><b>Piloting</b> — +8% rover speed and +10% rover cargo hold per level. Max 5.</li>
-          <li><b>Weapons</b> — +12% weapon and defense turret damage per level. Max 5.</li>
-        </ul>
-      </section>
-
-      <section id="howto-objectives">
-        <h2>Objective chain</h2>
-        <ol>
-          <li>Salvage scrap &amp; rations from your crashed ship (walk in &amp; press E)</li>
-          <li>Build an Emergency Shelter (B to build — sleep on the bunk &amp; refill O₂)</li>
-          <li>Scan with Q and mine Regolith, Hematite or Glacial Ice (hold Left Click)</li>
-          <li>Build a Solar Array to power your colony</li>
-          <li>Build MOXIE O₂ Generator, CO₂ Scrubber &amp; Thermal Regulator for life support</li>
-          <li>Build a Refinery &amp; reprocess raw ore/ice into minerals &amp; Water (Tab)</li>
-          <li>Build a Workshop &amp; craft Metal Plates or Structural Beams (Tab → Parts)</li>
-          <li>Build a Research Lab &amp; research blueprints for Parts &amp; tech (J)</li>
-          <li>Build a Greenhouse or Water Extractor for sustainable Food &amp; Water</li>
-          <li>Research, fabricate parts &amp; craft the Mars Rover (F to drive)</li>
-          <li>Protect &amp; expand (Rad Shelter, Medbay, Battery, Turret, Reactor, Habitat or Landing Pad)</li>
-          <li>Research, build &amp; power the Comm Tower to establish contact with Earth!</li>
-        </ol>
-        <p>The HUD shows the current objective and live have/need progress. Completing steps also unlocks extra survival meters.</p>
-      </section>
-
-      <section id="howto-hazards">
-        <h2>Hazards</h2>
-        <ul>
-          <li><b>Dust storms</b> cut Solar Array output to 25% and throw grit across the visor. Batteries or a Nuclear Reactor keep life support running.</li>
-          <li><b>Solar flares</b> happen once every 10 sols, on sol 10, 20, 30, and so on. The HUD warns first so you can get inside. There are no random flares in between. Get inside a Radiation Storm Shelter or another shielded building. The Habitat shields 78%; the Emergency Shelter shields 65%.</li>
-          <li><b>Night cold</b> drains suit power faster. Sleep through the night in a bunk when Rest is low.</li>
-          <li><b>Base power loss</b> takes active life support and heating offline. The Emergency Shelter stays passively safe only while the colony has no power consumers.</li>
-        </ul>
-        <h3>Hostiles</h3>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>Threat</th><th>Notes</th><th>Drops</th></tr></thead>
-            <tbody>
-              <tr><td>Rogue Drone</td><td>HP 45, damage 7, aggro 32 m.</td><td>scrap 2–4, circuit 0–1, cuprite 1–2</td></tr>
-              <tr><td>Martian Spider</td><td>HP 34, damage 6, aggro 28 m.</td><td>chitin 1–3, biogel 0–1</td></tr>
-              <tr><td>Giant Burrow Spider</td><td>HP 88, damage 14, aggro 34 m.</td><td>chitin 2–4, biogel 2–3, titanite 1–2</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>Craft a Plasma Cutter, then a Pulse Rifle, and press <b>2</b> to fight. Defense Turrets destroy rogue drones within 34 m. Giant mutated Martian spiders drop Alien Chitin and Biogel Resin for Chitin Exo-Plating. Far-zone Giant Burrow Spiders are tougher and announce themselves with a ground tremor.</p>
-      </section>
-
-      <section id="howto-relays">
-        <h2>Relay posts and distance zones</h2>
-        <ul>
-          <li><b>SAFE BASIN</b> — within 45 m of the origin.</li>
-          <li><b>MID ORE BELT</b> — 45 m to 110 m.</li>
-          <li><b>DEEP HAZARD ZONE</b> — beyond 110 m.</li>
-        </ul>
-        <p>When you travel more than 45 m from the origin, a COLONY BASE beacon points home. O₂/Power Relay Posts chain a lifeline: a relay is active when the colony is powered and the post is within 55 m of a non-relay building or another active relay. Stand within 16 m of an active relay to refill suit O₂ and Power.</p>
-      </section>
-
-      <section id="howto-saving">
+      <section id="saving">
         <h2>Saving</h2>
-        <p>Press <b>F5</b> or use <b>Save Game</b> in the pause menu to write the manual save slot. A <b>Game saved</b> toast confirms it. Continue Colony loads the most recent save.</p>
-        <p>At the start of every new sol, SOLFALL keeps a rotating set of the last 3 sol autosaves, labelled <b>Sol N autosave</b>. It also autosaves when the window is closed or hidden, so quitting does not lose progress. A silent autosave still runs every 15 seconds.</p>
-        <p><b>Load Game</b> lists the manual save and autosave slots with sol number, timestamp, and play time. You can delete a slot from that screen. <b>Export Save</b> writes a <code>.json</code> backup, and <b>Import Save</b> restores one. Saves stay in browser <code>localStorage</code>, which works under <code>file://</code> in Microsoft Edge app mode. Existing v0.2.x colonies migrate automatically and keep their progress.</p>
+        <ul>
+          <li><b>Save Game</b> in the pause menu (<b>Esc</b>) writes the manual save.</li>
+          <li><b>F5</b>, or <b>Quick-Save [F5]</b> in the pause menu, writes the quick-save. <b>F9</b> loads it.</li>
+          <li>The game autosaves at the start of each new sol, and when you quit or return to the title screen.</li>
+          <li><b>Load Save</b> in the pause menu and <b>Continue Colony</b> on the title screen load your most recent save.</li>
+        </ul>
       </section>
 
-      <section id="howto-tips">
-        <h2>Tips</h2>
+      <section id="daynight">
+        <h2>Day, night, and solar flares</h2>
         <ul>
-          <li>Salvage the ship first. The Emergency Shelter costs only Scrap.</li>
-          <li>Scan before you wander. Rich Seams are the fastest early ore.</li>
-          <li>Refine Glacial Ice when Water unlocks. Do not wait until the meter is empty.</li>
-          <li>Place relays before long mid-belt trips so the suit can refill on the way back.</li>
-          <li>Watch the flare warning on sol 10, 20, 30, and later multiples of 10. A Radiation Storm Shelter is the only 100% shield.</li>
-          <li>If the laptop touchpad feels jumpy, leave Touchpad mode on. You can also turn with the <b>← / → Arrow Keys</b>, or switch to Simple Look.</li>
-          <li>Keep the Solar Array in mind at dusk. Night drops solar output to 0 kW.</li>
+          <li>In v0.6.3, one sol lasts 4 real minutes. About 70% of each sol is daylight and about 30% is night.</li>
+          <li>Solar Arrays stop producing power at night, and nights are much colder, so suit power drains faster.</li>
+          <li>Solar flares happen only on every 10th sol: Sol 10, 20, 30, and so on. A warning appears before the flare hits. Get inside, ideally a Radiation Storm Shelter.</li>
+          <li>Hostile alien creatures roam the surface. Your Emergency Arc Pistol is ready from the start on <b>2</b>, and powered Auto-Turrets defend the base.</li>
         </ul>
       </section>
     </main>
   </div>
 
   <footer>
-    <p><a href="index.html">Back to download</a> • SOLFALL is original IP. Public pages describe the built game only.</p>
+    <p><a href="index.html">Back to download</a> • SOLFALL is original IP.</p>
   </footer>
 </body>
 </html>
