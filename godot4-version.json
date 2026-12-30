@@ -1,9 +1,9 @@
 {
-  "version": "0.6.1",
-  "tag": "v0.6.1-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.1-godot4/SOLFALL-Godot4-0.6.1-win64.zip",
-  "sha256": "29c01ab30890b0bd0dbf0cf5979175fefbe3bb3d899fdf1ba5e7dadf9c34bdd9",
-  "size_bytes": 175544578,
-  "notes": "Realistic first-person EVA spacesuit arm & weighted pickaxe swing, refined Vanguard MK-I Humanoid & Scout/Mining Drones with woven carbon & ceramic-pearl PBR, space-modern dark-glass Title Screen, Emergency Shelter exit & interior cleanup, and 10 salvageable crashed-ship wreckage pieces + richer early base materials.",
+  "version": "0.6.2",
+  "tag": "v0.6.2-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.2-godot4/SOLFALL-Godot4-0.6.2-win64.zip",
+  "sha256": "22ea33d78aed96cace363995342615b0edb42ab5fa006155febf7710c1c06926",
+  "size_bytes": 179291984,
+  "notes": "Wider straight-line walk-in and walk-out exits on every building, modern sci-fi interiors including a cleaned-up Refinery, fixed first-person EVA arm and glove, more realistic crashed ship and salvage wreckage, color-coded ore rocks with matching labels, and a survival and upgrade balance pass.",
   "released": "2026-12-29"
 }
