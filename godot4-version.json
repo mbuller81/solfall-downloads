@@ -5,5 +5,6 @@
   "sha256": "8fb9b72854d3b92ab40f727e6a6857ecdf135f503e55626955d010aeeae107d0",
   "size_bytes": 184471255,
   "notes": "Fixed first-person EVA arm with zero open space and zoomed-out pickaxe framing showing the full forged head, realistic sculpted Emergency Arc Pistol held in the EVA arm with holographic micro-sight, walkable auto-connecting pressurized glass corridors between nearby buildings, non-overlapping distance-faded ore scan labels, and a lived-in modern sci-fi Habitat interior.",
-  "released": "2026-12-29"
+  "released": "2026-12-29",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.3-godot4/SOLFALL-Godot4-0.6.3-win64.zip"
 }
