@@ -1,10 +1,10 @@
 {
-  "version": "0.6.9",
-  "tag": "v0.6.9-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.9-godot4/SOLFALL-Godot4-0.6.9-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.9-godot4/SOLFALL-Godot4-0.6.9-win64.zip",
-  "sha256": "2132cc0a06a28c435a1abccb71de78be9f1e6fade7ae58d4d148b470c4e01152",
-  "size_bytes": 176338023,
-  "notes": "Bug-fix and polish pass: cleared the HAB exterior doorway across +/-0.9 m offsets with no jamb-to-wall corner wedging; wired Fleet Roster [N] left-click orders (MINE LOOP, GUARD, ESCORT, IDLE) to the live robot task queue API so VANGUARD-1 and crews respond immediately; unified Starter HAB interior detection so exterior exits and entries run exactly one airlock cycle (no double cycle) and walking back from the Refinery to the HAB through pressurized tunnels triggers zero false cycles; smooth time-eased twilight across dusk (0.775-0.835) with no brightness step at 0.80; Next-Step Hints now prioritize Workshop crafting, power expansion, robot crews, Kit Bench, and Nuclear Reactor ahead of an idle Research Lab; fixed inverted procedural rock normals and excluded scatter rocks from the crashed ship footprint, removing the dark patch beside the hull; added View in Codex links to disabled states in Build, Research, and Terraforming Tower panels; balanced HAB floor luminance (~86 mean); upgraded close-range terrain with UDN detail normals and micro-grit, plus richer horizon-to-zenith Mars sky variation.",
+  "version": "0.6.10",
+  "tag": "v0.6.10-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.10-godot4/SOLFALL-Godot4-0.6.10-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.10-godot4/SOLFALL-Godot4-0.6.10-win64.zip",
+  "sha256": "7cb8b3e1e657f0399d4c5015dc4460f055de748e8f0b32c63ad46e55c9e331b5",
+  "size_bytes": 176170325,
+  "notes": "Hotfix: clicking the floating Fleet Roster [N] (rows, order bar, title bar, right-click context menus) or the Robotics panel [U] no longer swings the pickaxe or fires the mining laser; clicks on any UI panel, button, hint card or context menu never trigger tool use, sidearm fire, the rover drill or building placement, including a press that starts on a panel and is dragged off or held while Alt re-captures the cursor, and tool use is blocked while the Alt free cursor or any menu is open; normal clicks in the world still use your tool. Outdoor footsteps on the Martian surface are about half as loud (-6 dB); interior footsteps are unchanged.",
   "released": "2026-12-30"
 }
