@@ -15,11 +15,11 @@
       <a href="index.html">Download</a>
       <a href="how-to-play.html" aria-current="page">How to Play</a>
     </nav>
-    <div class="ver">v0.6.6</div>
+    <div class="ver">v0.6.7</div>
   </header>
 
   <div class="howto-hero" style="background-image: linear-gradient(180deg, rgba(12,8,7,0.35), rgba(12,8,7,0.9)), url('assets/key-art.jpg');">
-    <p class="eyebrow">FIELD MANUAL • v0.6.6</p>
+    <p class="eyebrow">FIELD MANUAL • v0.6.7</p>
     <h1>How to Play</h1>
     <p>Crash-land in the Jezero Sector, keep your suit alive, and build a pressurized colony you can walk inside. Press <b>F1</b> in game to open the built-in field reference.</p>
   </div>
@@ -44,7 +44,7 @@
       <section id="install">
         <h2>Install and launch</h2>
         <ol>
-          <li>Download <b>SOLFALL-Godot4-0.6.5-win64.zip</b> from the <a href="index.html">download page</a>.</li>
+          <li>Download <b>SOLFALL-Godot4-0.6.7-win64.zip</b> from the <a href="index.html">download page</a>.</li>
           <li>Right-click the zip, choose <b>Extract All</b>, and unzip it anywhere on your PC.</li>
           <li>Open the unzipped folder and double-click <b>SOLFALL.exe</b>.</li>
           <li>If Windows SmartScreen shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
@@ -191,13 +191,26 @@
       <section id="daynight">
         <h2>Day, night, and solar flares</h2>
         <ul>
-          <li>In v0.6.6, one sol lasts 16 real minutes: 80% daylight and 20% night.</li>
+          <li>In v0.6.7, one sol lasts 16 real minutes: 80% daylight and 20% night.</li>
           <li>Solar Arrays stop producing power at night, and nights are much colder, so suit power drains faster.</li>
           <li>Solar flares happen only on every 10th sol: Sol 10, 20, 30, and so on. A warning appears before the flare hits. Get inside, ideally a Radiation Storm Shelter.</li>
           <li>A hostile alien predator — the Rift Stalker — roams the outer ridges. Your Emergency Arc Pistol is ready from the start on <b>2</b>, and powered Auto-Turrets defend the base.</li>
         </ul>
       </section>
-    </main>
+    
+    <section class="card">
+      <h2>Glaciers, Gas Fractionator &amp; Terraforming Towers</h2>
+      <p>Mining and refining <strong>Glacial Ice</strong> yields Water plus <strong>Frozen CO₂</strong>, <strong>Nitrogen Ice</strong>, and <strong>Trace Volatiles</strong>. Higher-tier tools (Mining Drill, Mining Laser) and Mining skills improve your frozen gas ratios. Step inside a <strong>Gas Fractionator</strong> to process those into <strong>Compressed CO₂</strong>, <strong>Buffer Nitrogen</strong>, and <strong>Atmosphere Mix</strong> canisters (or run a CO₂ Electrolyzer Cycle for Suit O₂).</p>
+      <p>Deploy a <strong>Terraforming Tower</strong> (<code>[B]</code>, shows its dome radius ring while placing), press <code>[E]</code> to load Atmosphere Mix canisters, and keep it powered. Inside its radius, atmospheric pressure, warmth, and O₂ slowly climb—reducing suit O₂ and cold drain. Research Mk II and Mk III in the Lab for wider domes (56 m / 82 m) and eventual breathable zones.</p>
+    </section>
+    <section class="card">
+      <h2>Kit Bench [F] &amp; Exterior Airlocks</h2>
+      <p>Build a <strong>Kit Bench</strong> (or step inside your Fabricator Workshop) and press <code>[F]</code> to fit modular upgrades across four chassis: <strong>EVA Suit Rig</strong>, <strong>Mining Rig</strong>, <strong>Rover Frame</strong>, and <strong>Fleet Chassis</strong>. Every module draws from your chassis <strong>Power Bus (W)</strong> and <strong>Thermal Load (TH)</strong> budgets, and staging a module shows live green/red stat deltas before you click <strong>Confirm Fit</strong>.</p>
+      <p>Crossing an exterior door of a pressurized building runs a 3.5-second <strong>Airlock Cycle</strong> shown on the left HUD. Research and fit <strong>Fast-Cycle Airlock Seals</strong> to cut it to ~1.6 seconds. Connected interior tunnels never cycle, and fully breathable Terraforming Tower zones skip airlock cycles automatically.</p>
+      <p><strong>Touchpad Tip:</strong> Tap <code>[Alt]</code> anytime to free your cursor for the floating <strong>Fleet Roster [N]</strong>, then use the left-click order bar (<strong>MINE LOOP</strong>, <strong>GUARD</strong>, <strong>ESCORT</strong>, <strong>IDLE</strong>) without needing right-click.</p>
+    </section>
+
+  </main>
   </div>
 
 

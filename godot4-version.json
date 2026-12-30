@@ -1,10 +1,10 @@
 {
-  "version": "0.6.6",
-  "tag": "v0.6.6-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.6-godot4/SOLFALL-Godot4-0.6.6-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.6-godot4/SOLFALL-Godot4-0.6.6-win64.zip",
-  "sha256": "6d8a7a14c6a70e8e0551ca833d0757ab7720e1d07c1ff810a7e2e731091105ea",
-  "size_bytes": 176271827,
-  "notes": "Unified modern dark-glass UI across all menus with live UI Scale slider, consistent header/tab/content/footer layout, smooth animations, visible scrollbars, and tooltips; Context-aware Next-Step Hint card on the left HUD (dismissible, rate-limited, toggleable in Settings); Unified Crafting Codex [C] with Refining/Parts/Buildings/Equipment/Robots tabs, search, clickable drill-down from any building down to raw ore rocks, breadcrumbs/back, and a live HUD shopping list pin; Timed Workshop Fabrication Queue with multi-run batches, progress bars, away-from-Workshop progression, and COLLECT button; plus night power-budget warnings, Fleet Roster top-right HUD clamping, and [E] on Battery Banks to open the Mk I-V upgrade card.",
+  "version": "0.6.7",
+  "tag": "v0.6.7-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.7-godot4/SOLFALL-Godot4-0.6.7-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.7-godot4/SOLFALL-Godot4-0.6.7-win64.zip",
+  "sha256": "748341ebd783fabf41b7af1f4dd5b1f81f2d1c1973512649991b27cf921d3efd",
+  "size_bytes": 176322615,
+  "notes": "Glacial Ice multi-yield (Water, Frozen CO2, Nitrogen Ice, Trace Volatiles) with tool/skill gas ratios & Gas Fractionator refining into Atmosphere Mix canisters; Terraforming Towers (Mk I-III) with tiered research, placement radius ring, subtle dome shimmer, HUD pressure/O2/warmth readout & Tower Status Panel; Kit Bench [F] modular chassis fitting for Suit, Tool, Rover & Fleet with Power Bus/Thermal budgets and inline green/red stat deltas; Exterior Airlock 3.5s pressurize/depressurize cycle with Fast-Cycle Seals upgrade and tunnel/breathable-zone bypass; plus v0.6.5 QA fixes (Alt free cursor + touchpad left-click Fleet Roster orders, Refinery robot exit pathing, starboard wing & rock UVs/tangents, early-base night power balance, smooth twilight, and Certification presets/prereqs/unlocks). QA pass: accurate kW·s power units & sunset-charge night deficit checks, non-blocking Hint Card power line, [G]/[H] eat/drink hotkeys, SSAO toggle & lighter Medium SSAO, scalable Fleet Roster, scroll-clipping fixes, Codex links, sunset god rays, night moons, and wide-clearance tunnel collision.",
   "released": "2026-12-30"
 }
