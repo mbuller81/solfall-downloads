@@ -1,10 +1,10 @@
 {
-  "version": "0.6.7",
-  "tag": "v0.6.7-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.7-godot4/SOLFALL-Godot4-0.6.7-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.7-godot4/SOLFALL-Godot4-0.6.7-win64.zip",
-  "sha256": "748341ebd783fabf41b7af1f4dd5b1f81f2d1c1973512649991b27cf921d3efd",
-  "size_bytes": 176322615,
-  "notes": "Glacial Ice multi-yield (Water, Frozen CO2, Nitrogen Ice, Trace Volatiles) with tool/skill gas ratios & Gas Fractionator refining into Atmosphere Mix canisters; Terraforming Towers (Mk I-III) with tiered research, placement radius ring, subtle dome shimmer, HUD pressure/O2/warmth readout & Tower Status Panel; Kit Bench [F] modular chassis fitting for Suit, Tool, Rover & Fleet with Power Bus/Thermal budgets and inline green/red stat deltas; Exterior Airlock 3.5s pressurize/depressurize cycle with Fast-Cycle Seals upgrade and tunnel/breathable-zone bypass; plus v0.6.5 QA fixes (Alt free cursor + touchpad left-click Fleet Roster orders, Refinery robot exit pathing, starboard wing & rock UVs/tangents, early-base night power balance, smooth twilight, and Certification presets/prereqs/unlocks). QA pass: accurate kW·s power units & sunset-charge night deficit checks, non-blocking Hint Card power line, [G]/[H] eat/drink hotkeys, SSAO toggle & lighter Medium SSAO, scalable Fleet Roster, scroll-clipping fixes, Codex links, sunset god rays, night moons, and wide-clearance tunnel collision.",
+  "version": "0.6.8",
+  "tag": "v0.6.8-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.8-godot4/SOLFALL-Godot4-0.6.8-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.8-godot4/SOLFALL-Godot4-0.6.8-win64.zip",
+  "sha256": "5bf324dbdee8d090085edfa3ba560d6bbf72a93de532363a1955031ec713f8ac",
+  "size_bytes": 181637139,
+  "notes": "Bug-fix and polish pass: tunnel walking from the HAB center at +/-0.9 m offsets no longer snags or triggers false exterior airlock cycles, and exterior doorways are clear; removed the dark Lab slab, fixed starboard wing shading, reshaped the port wing debris (no dark triangle) and removed the black patch under the hull; brighter HAB floor and interior fill lights; smooth twilight with no dusk brightness step; longer Next-Step Hint chain through Workshop crafting, power expansion, robot crews, the Kit Bench and a Nuclear Reactor before Terraforming Mk II-III; airlock cycle sound, hatches that close during the cycle, movement lock while cycling and [X] Emergency Blow-Down (-6% suit O2); Terraforming Towers thicken the air over several sols with visible stages (Unbreathable, Thin, Marginal, Breathable with Mask, Breathable) and Research Certification gates (Lv II for Mk II, Lv IV for Mk III); Kit Bench loadout presets (3 per chassis) with duplicate/chassis validation and Codex links; Battery Upgrade rows scroll cleanly at 130% UI scale; close-range terrain detail normals, pebble scatter and distance dust haze.",
   "released": "2026-12-30"
 }
