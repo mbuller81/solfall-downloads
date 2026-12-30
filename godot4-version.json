@@ -1,9 +1,9 @@
 {
-  "version": "0.6.2",
-  "tag": "v0.6.2-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.2-godot4/SOLFALL-Godot4-0.6.2-win64.zip",
-  "sha256": "22ea33d78aed96cace363995342615b0edb42ab5fa006155febf7710c1c06926",
-  "size_bytes": 179291984,
-  "notes": "Wider straight-line walk-in and walk-out exits on every building, modern sci-fi interiors including a cleaned-up Refinery, fixed first-person EVA arm and glove, more realistic crashed ship and salvage wreckage, color-coded ore rocks with matching labels, and a survival and upgrade balance pass.",
+  "version": "0.6.3",
+  "tag": "v0.6.3-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.3-godot4/SOLFALL-Godot4-0.6.3-win64.zip",
+  "sha256": "8fb9b72854d3b92ab40f727e6a6857ecdf135f503e55626955d010aeeae107d0",
+  "size_bytes": 184471255,
+  "notes": "Fixed first-person EVA arm with zero open space and zoomed-out pickaxe framing showing the full forged head, realistic sculpted Emergency Arc Pistol held in the EVA arm with holographic micro-sight, walkable auto-connecting pressurized glass corridors between nearby buildings, non-overlapping distance-faded ore scan labels, and a lived-in modern sci-fi Habitat interior.",
   "released": "2026-12-29"
 }
