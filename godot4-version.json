@@ -1,10 +1,10 @@
 {
-  "version": "0.7.0",
-  "tag": "v0.7.0-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.0-godot4/SOLFALL-Godot4-0.7.0-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.0-godot4/SOLFALL-Godot4-0.7.0-win64.zip",
-  "sha256": "71e73630f2b250906a7625044d5d99ebf60c3fa33dda25daff32b2a84daa9879",
-  "size_bytes": 180709859,
-  "notes": "SOLFALL v0.7.0: Real two-hatch airlock chambers with interlocking hatches, chamber hold, live kPa gauges & red/green status lights, full-cycle hiss + equalize clunk, visor frost/dust streaks, fixed Refinery-Workshop & Workshop-Lab tunnels with merged handrails/cable trays/grating normals/warning-stripe sills, non-mirrored signs, interior hum in tunnels, thin-air muffled outdoor wind, toggleable head bob, smoother dusk, fixed toast timing, Codex links, hint progression, and a rebuilt auto-updater (left-side status pill, automatic download & fixed Windows installer).",
+  "version": "0.7.1",
+  "tag": "v0.7.1-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.1-godot4/SOLFALL-Godot4-0.7.1-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.1-godot4/SOLFALL-Godot4-0.7.1-win64.zip",
+  "sha256": "4bbb3cf7db83d6a0a03bedb567a3ae4cd4626574acbcc1c07c13f73a652ab6cd",
+  "size_bytes": 184436554,
+  "notes": "SOLFALL v0.7.1: Hardened Windows auto-updater (PID wait, .bak backup/rollback, old-exe relaunch on failure, DisableDelayedExpansion + %% path escaping), fixed Refinery-Workshop and Workshop-Lab tunnel collisions & interior overlap across +/-0.9 m offsets, Starter HAB robot airlock exit & hatch interlock, fixed exit blow-down -6% O2 cost, brushed gunmetal hatch seal bezels, stronger edge visor frost, captured-mode floating-panel click guard, and Solar Array hint priority on daytime power deficit.",
   "released": "2026-12-30"
 }
