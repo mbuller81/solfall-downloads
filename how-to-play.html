@@ -15,11 +15,11 @@
       <a href="index.html">Download</a>
       <a href="how-to-play.html" aria-current="page">How to Play</a>
     </nav>
-    <div class="ver">v0.6.5</div>
+    <div class="ver">v0.6.6</div>
   </header>
 
   <div class="howto-hero" style="background-image: linear-gradient(180deg, rgba(12,8,7,0.35), rgba(12,8,7,0.9)), url('assets/key-art.jpg');">
-    <p class="eyebrow">FIELD MANUAL • v0.6.5</p>
+    <p class="eyebrow">FIELD MANUAL • v0.6.6</p>
     <h1>How to Play</h1>
     <p>Crash-land in the Jezero Sector, keep your suit alive, and build a pressurized colony you can walk inside. Press <b>F1</b> in game to open the built-in field reference.</p>
   </div>
@@ -78,7 +78,8 @@
               <tr><td><b>1</b></td><td>Put away the weapon and return to your mining tool.</td></tr>
               <tr><td><b>2</b></td><td>Equip the Emergency Arc Pistol, or a plasma weapon you have crafted.</td></tr>
               <tr><td><b>Q</b></td><td>Survey scan. Marks nearby ore, blueprint canisters, and salvage for 8 seconds. Base range is 70 m.</td></tr>
-              <tr><td><b>B</b></td><td>Open or close the Build menu.</td></tr>
+              <tr><td><b>C</b></td><td>Open Unified Crafting Codex (recipes, drill-down to ore, HUD shopping list pin)</td></tr>
+        <tr><td><b>B</b></td><td>Open or close the Build menu.</td></tr>
               <tr><td><b>R</b> or <b>J</b></td><td>Open or close the Research menu.</td></tr>
               <tr><td><b>Tab</b></td><td>Open or close Cargo, which also holds the Refinery, Parts, Fabricator, and Drones &amp; Robots tabs.</td></tr>
               <tr><td><b>U</b></td><td>Open or close the fleet panel for drones and humanoid robots.</td></tr>
@@ -190,7 +191,7 @@
       <section id="daynight">
         <h2>Day, night, and solar flares</h2>
         <ul>
-          <li>In v0.6.5, one sol lasts 16 real minutes: 80% daylight and 20% night.</li>
+          <li>In v0.6.6, one sol lasts 16 real minutes: 80% daylight and 20% night.</li>
           <li>Solar Arrays stop producing power at night, and nights are much colder, so suit power drains faster.</li>
           <li>Solar flares happen only on every 10th sol: Sol 10, 20, 30, and so on. A warning appears before the flare hits. Get inside, ideally a Radiation Storm Shelter.</li>
           <li>A hostile alien predator — the Rift Stalker — roams the outer ridges. Your Emergency Arc Pistol is ready from the start on <b>2</b>, and powered Auto-Turrets defend the base.</li>
@@ -198,6 +199,28 @@
       </section>
     </main>
   </div>
+
+
+  <section class="panel" id="codex">
+    <p class="eyebrow">RECIPE TREE &amp; SHOPPING LIST</p>
+    <h2>Unified Crafting Codex [C]</h2>
+    <p>Press <b>[C]</b> anywhere on Mars to open the Crafting Codex without running between buildings. Switch between <b>Refining</b>, <b>Parts</b>, <b>Buildings</b>, <b>Equipment</b>, and <b>Robots &amp; Drones</b>, or type in the search box to filter instantly.</p>
+    <ul class="steps">
+      <li><b>Green &amp; Red Have/Need Counts:</b> Every entry lists its exact parts and materials, required station, and research status.</li>
+      <li><b>Click to Drill Down:</b> Click any ingredient to trace a Building → Part → Refined Material → Ore Rock (showing its color chip, required mining tool tier, and Mars zone). Use the breadcrumbs or <b>← BACK</b> button to climb back up.</li>
+      <li><b>Pin to HUD:</b> Click <b>Pin to HUD</b> on any recipe to display a compact, live-updating shopping list on the left HUD below your Next-Step Hint card.</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="hints-fabrication">
+    <p class="eyebrow">GUIDANCE &amp; TIMED PRODUCTION</p>
+    <h2>Next-Step Hints &amp; Workshop Fabrication Queue</h2>
+    <ul class="steps">
+      <li><b>Next-Step Hint Card (Left HUD):</b> Highlights the single highest-priority action from your live colony state—such as low O₂, night power deficits, ready buildings, raw ore waiting to refine, idle robots, or an idle Research Lab. Dismiss any hint with <b>×</b> or toggle hints off completely in <b>Settings</b> (where you can also adjust <b>UI Scale</b>).</li>
+      <li><b>Workshop Fabrication Queue ([Tab] → Parts / Fabricator):</b> Step inside your Fabricator Workshop to queue timed multi-run component batches (×1, ×5, ×10) or equipment jobs. Jobs show live progress bars and time remaining, keep running while you explore outside, and deliver their output when you click <b>COLLECT</b>.</li>
+      <li><b>Quick Battery Upgrades:</b> Press <b>[E]</b> directly on any placed Battery Bank to open its Mk I–V upgrade card.</li>
+    </ul>
+  </section>
 
   <footer>
     <p><a href="index.html">Back to download</a> • SOLFALL is original IP.</p>

@@ -16,14 +16,14 @@
         <a href="index.html" aria-current="page">Download</a>
         <a href="how-to-play.html">How to Play</a>
       </nav>
-      <div class="ver">v0.6.5</div>
+      <div class="ver">v0.6.6</div>
     </header>
     <main class="hero-copy">
       <p class="eyebrow">JEZERO SECTOR • FIRST-PERSON MARS SURVIVAL</p>
       <h1>Crash-land on Mars.<br />Build a colony you can walk inside.</h1>
       <p class="pitch">SOLFALL is an original first-person 3D survival game for Windows. Mine finite ore deposits, refine minerals, research blueprints, fabricate parts, and keep oxygen, water, food, and suit integrity alive through freezing nights and solar flares.</p>
       <div class="hero-actions">
-        <a class="download" href="https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.5-godot4/SOLFALL-Godot4-0.6.5-win64.zip">Download for Windows</a>
+        <a class="download" href="https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.6-godot4/SOLFALL-Godot4-0.6.6-win64.zip">Download for Windows</a>
         <a class="howto-link" href="how-to-play.html">How to Play</a>
       </div>
       <p class="meta">Windows 10/11 (64-bit) • Native .exe • about 168 MiB • auto-updates on launch</p>
@@ -32,17 +32,17 @@
 
   <section class="panel" id="install">
     <p class="eyebrow">NATIVE WINDOWS BUILD • GODOT 4</p>
-    <h2>Install SOLFALL v0.6.5</h2>
+    <h2>Install SOLFALL v0.6.6</h2>
     <p class="pitch">A native Windows game built with Godot 4: curved colony modules linked by walkable pressurized corridors, a drivable six-wheeled exploration rover, hostile alien creatures, and real-time Mars lighting.</p>
     <ol class="steps">
-      <li>Download <b>SOLFALL-Godot4-0.6.5-win64.zip</b> and unzip it anywhere on your PC.</li>
+      <li>Download <b>SOLFALL-Godot4-0.6.6-win64.zip</b> and unzip it anywhere on your PC.</li>
       <li>Double-click <b>SOLFALL.exe</b> (uses Direct3D 12 by default).</li>
       <li>If Windows SmartScreen shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
       <li>Optional Vulkan fallback: run <code>SOLFALL.exe --rendering-driver vulkan</code> from Command Prompt or PowerShell.</li>
     </ol>
     <p class="note">SOLFALL checks for updates on launch. When a new version is available, the title screen offers a <b>Download &amp; Update</b> button that installs it and keeps your saved colonies.</p>
-    <p class="meta">Windows 10/11 (64-bit) • 167.9 MiB zip (176,201,898 bytes) • Standalone .exe • Direct3D 12 + Vulkan • Controller support</p>
-    <p class="note">SHA-256: <code>8ded7ea834c25d913f98dd853d2f284997642eac3aefd9053bd2c8cd37f848bb</code></p>
+    <p class="meta">Windows 10/11 (64-bit) • 168.1 MiB zip (176,271,827 bytes) • Standalone .exe • Direct3D 12 + Vulkan • Controller support</p>
+    <p class="note">SHA-256: <code>6d8a7a14c6a70e8e0551ca833d0757ab7720e1d07c1ff810a7e2e731091105ea</code></p>
   </section>
 
   <section class="panel" id="screenshots">
@@ -66,6 +66,7 @@
   <section class="panel" id="changelog">
     <h2>Changelog</h2>
     <div class="changelog">
+      <article class="change"><h3>v0.6.6</h3><p>Unified modern dark-glass UI across all menus with a live UI Scale slider, consistent navigation bar, smooth animations, real scrollbars, and tooltips; context-aware Next-Step Hint card on the left HUD (dismissible, rate-limited, and toggleable in Settings); unified Crafting Codex [C] with search, clickable drill-down from any building down to raw ore rocks, and a live pinned HUD shopping list; timed Workshop Fabrication Queue with multi-run batches and COLLECT button; plus night power-budget warnings, Fleet Roster HUD clamping, and [E] on Battery Banks to open upgrades directly.</p></article>
       <article class="change"><h3>v0.6.5</h3><p>Long 16-minute sols with 80% daylight and 20% night, open doorways on both sides of connected buildings with auto-relocated consoles, indoor station requirements for the Refinery, Workshop, and Research Lab, a starter humanoid robot you command in [U], a new alien predator called the Rift Stalker, plus major QA fixes: Starter HAB solar generation, working Automated Drill Rigs and O₂/Power Relay Posts, outdoor suit CO₂ scrubbing, robot obstacle avoidance, rock depletion, tool-tier rules, and IDLE-by-default orders, rescaled survival drains, exhaustion effects at 0% Rest, scrollable menus, brighter nights and glowing windows, and wired Mining skill and Rover role bonuses.</p></article>
       <article class="change"><h3>v0.6.3</h3><p>Extended EVA arm with the full pickaxe visible, a sculpted Emergency Arc Pistol, walkable pressurized corridors between connected buildings, distance-faded ore labels, and a lived-in Habitat interior.</p></article>
       <article class="change"><h3>v0.6.2</h3><p>Straight-line building exits, sci-fi interiors and a rebuilt Refinery, realistic ship wreckage, color-coded ores, and a balance pass.</p></article>
@@ -74,6 +75,19 @@
   </section>
 
   
+  <section class="panel" id="whats-new-066">
+    <p class="eyebrow">RELEASE NOTES • v0.6.6</p>
+    <h2>What's New in SOLFALL v0.6.6</h2>
+    <ul class="steps">
+      <li><b>Unified Modern Dark-Glass UI &amp; UI Scale:</b> One cohesive aerospace theme across Build [B], Research [J], Cargo/Refinery/Workshop [Tab], Crafting Codex [C], Robotics [U], Fleet Roster [N], Certifications [K], Pause, Save/Load, Settings, and Game Over—with larger readable text, real scrollbars everywhere, tooltips on every control, smooth animations, and a live UI Scale slider in Settings.</li>
+      <li><b>Context-Aware Next-Step Hints (Left HUD):</b> Suggests the single most helpful next action based on live vitals, power budget, ore, buildings, research, and idle robots. Dismissible per hint, rate-limited so it never nags, and toggleable off in Settings.</li>
+      <li><b>Unified Crafting Codex [C] &amp; Pinned Shopping List:</b> Search and toggle between Refining, Parts, Buildings, Equipment, and Robots &amp; Drones from anywhere. Click any ingredient to drill down from Building → Part → Refined Material → Ore Rock (with color chip, tool tier, and Mars zone), complete with breadcrumbs, Back button, and a <b>Pin to HUD</b> live shopping list on the left HUD.</li>
+      <li><b>Workshop Fabrication Queue:</b> Queue timed multi-run component batches (×1, ×5, ×10) or equipment inside your Fabricator Workshop with progress bars, time remaining, and a green <b>COLLECT</b> button. Jobs keep running while you explore outside.</li>
+      <li><b>Playtest Polish:</b> Left-side night power-budget warnings when placing heavy buildings, automatic Fleet Roster clamping below the top-right Power HUD, and pressing <b>[E]</b> on any Battery Bank opens its Mk I–V upgrade card directly.</li>
+    </ul>
+    <p class="meta">ZIP SHA-256: <code>6d8a7a14c6a70e8e0551ca833d0757ab7720e1d07c1ff810a7e2e731091105ea</code> • Size: 176,271,827 bytes (~168.1 MiB)</p>
+  </section>
+
   <section class="panel" id="whats-new-065">
     <p class="eyebrow">RELEASE NOTES • v0.6.5</p>
     <h2>What's New in SOLFALL v0.6.5</h2>
@@ -85,7 +99,7 @@
       <li><b>Research Prerequisites &amp; Battery Upgrades (Mk I–V):</b> Every blueprint in <b>[J]</b> shows green ✔ / red ✖ prerequisites. Research Battery Storage Mk II–V in the Lab to upgrade your Starter HAB Battery and Battery Banks up to 2,200 kWh with glowing cell racks and thermal fins.</li>
       <li><b>Martian Visual Realism &amp; Crashed Ship Wings:</b> Butterscotch Martian sky, blue-white low-sun sunset halo, Phobos &amp; Deimos at night, swept starboard ship wing &amp; sheared port debris, instanced rock scatter with LODs, persistent footprints &amp; rover tracks, subtle god rays, distant dust devil, corridor wayfinding signs, and spatial predator audio cues.</li>
     </ul>
-    <p class="meta">ZIP SHA-256: <code>8ded7ea834c25d913f98dd853d2f284997642eac3aefd9053bd2c8cd37f848bb</code> • Size: 176,201,898 bytes (~168.0 MiB)</p>
+    <p class="meta">ZIP SHA-256: <code>6d8a7a14c6a70e8e0551ca833d0757ab7720e1d07c1ff810a7e2e731091105ea</code> • Size: 176,271,827 bytes (~168.1 MiB)</p>
   </section>
 
   <footer>

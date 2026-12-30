@@ -1,10 +1,10 @@
 {
-  "version": "0.6.5",
-  "tag": "v0.6.5-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.5-godot4/SOLFALL-Godot4-0.6.5-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.5-godot4/SOLFALL-Godot4-0.6.5-win64.zip",
-  "sha256": "8ded7ea834c25d913f98dd853d2f284997642eac3aefd9053bd2c8cd37f848bb",
-  "size_bytes": 176201898,
-  "notes": "Four specialist humanoid crew types (Mining, Combat, Research, Command) with strict player-issued orders (zero auto-assignment), Dedicated Robotics Task Panel [U] with mineral picker/tool-tier gating/ordered task queues/bulk assign, Floating Fleet Roster HUD Window [N] + [Alt] with drag/resize/minimize persistence & right-click orders, real-time Field Certifications I-V [K] with 72h offline training, Research Prerequisites DAG with checkmarks [J], Multi-Level Battery Upgrades (Mk I-V) with per-level Research Lab blueprints, Crashed Ship swept wings, Martian visual realism (butterscotch sky, blue-white sunset halo, Phobos & Deimos, instanced rocks with LODs, persistent footprints/rover tracks, god rays, dust devil, corridor wayfinding signs, spatial Rift Stalker audio cues), and v0.6.4 QA fixes.",
-  "released": "2026-12-29"
+  "version": "0.6.6",
+  "tag": "v0.6.6-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.6-godot4/SOLFALL-Godot4-0.6.6-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.6-godot4/SOLFALL-Godot4-0.6.6-win64.zip",
+  "sha256": "6d8a7a14c6a70e8e0551ca833d0757ab7720e1d07c1ff810a7e2e731091105ea",
+  "size_bytes": 176271827,
+  "notes": "Unified modern dark-glass UI across all menus with live UI Scale slider, consistent header/tab/content/footer layout, smooth animations, visible scrollbars, and tooltips; Context-aware Next-Step Hint card on the left HUD (dismissible, rate-limited, toggleable in Settings); Unified Crafting Codex [C] with Refining/Parts/Buildings/Equipment/Robots tabs, search, clickable drill-down from any building down to raw ore rocks, breadcrumbs/back, and a live HUD shopping list pin; Timed Workshop Fabrication Queue with multi-run batches, progress bars, away-from-Workshop progression, and COLLECT button; plus night power-budget warnings, Fleet Roster top-right HUD clamping, and [E] on Battery Banks to open the Mk I-V upgrade card.",
+  "released": "2026-12-30"
 }
