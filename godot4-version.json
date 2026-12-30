@@ -1,10 +1,10 @@
 {
-  "version": "0.6.4",
-  "tag": "v0.6.4-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.4-godot4/SOLFALL-Godot4-0.6.4-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.4-godot4/SOLFALL-Godot4-0.6.4-win64.zip",
-  "sha256": "644834ca1c9583e2df26471a03cebf540f24bc4ad2970910f963132f16913dcd",
-  "size_bytes": 176106618,
-  "notes": "Long 16-minute Martian sols with 80% daylight / 20% night, open docked doorways on both sides of connected buildings with auto-relocated interior consoles, indoor station requirements for Refinery/Workshop/Lab, a starter humanoid robot you command in [U], a new alien predator called the Rift Stalker, plus QA fixes (Starter HAB solar power, Drill Rig mining, Relay Post O2/power refill, outdoor suit CO2 scrubbing, robot collision/depletion/tool-tier/0-HP & IDLE default, rescaled 960s survival drains, Rest=0 fatigue, scrollable 1600x900 UI, brighter night & glowing windows, and role/skill bonuses).",
+  "version": "0.6.5",
+  "tag": "v0.6.5-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.5-godot4/SOLFALL-Godot4-0.6.5-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.5-godot4/SOLFALL-Godot4-0.6.5-win64.zip",
+  "sha256": "8ded7ea834c25d913f98dd853d2f284997642eac3aefd9053bd2c8cd37f848bb",
+  "size_bytes": 176201898,
+  "notes": "Four specialist humanoid crew types (Mining, Combat, Research, Command) with strict player-issued orders (zero auto-assignment), Dedicated Robotics Task Panel [U] with mineral picker/tool-tier gating/ordered task queues/bulk assign, Floating Fleet Roster HUD Window [N] + [Alt] with drag/resize/minimize persistence & right-click orders, real-time Field Certifications I-V [K] with 72h offline training, Research Prerequisites DAG with checkmarks [J], Multi-Level Battery Upgrades (Mk I-V) with per-level Research Lab blueprints, Crashed Ship swept wings, Martian visual realism (butterscotch sky, blue-white sunset halo, Phobos & Deimos, instanced rocks with LODs, persistent footprints/rover tracks, god rays, dust devil, corridor wayfinding signs, spatial Rift Stalker audio cues), and v0.6.4 QA fixes.",
   "released": "2026-12-29"
 }

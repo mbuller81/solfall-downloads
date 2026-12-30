@@ -15,11 +15,11 @@
       <a href="index.html">Download</a>
       <a href="how-to-play.html" aria-current="page">How to Play</a>
     </nav>
-    <div class="ver">v0.6.4</div>
+    <div class="ver">v0.6.5</div>
   </header>
 
   <div class="howto-hero" style="background-image: linear-gradient(180deg, rgba(12,8,7,0.35), rgba(12,8,7,0.9)), url('assets/key-art.jpg');">
-    <p class="eyebrow">FIELD MANUAL • v0.6.4</p>
+    <p class="eyebrow">FIELD MANUAL • v0.6.5</p>
     <h1>How to Play</h1>
     <p>Crash-land in the Jezero Sector, keep your suit alive, and build a pressurized colony you can walk inside. Press <b>F1</b> in game to open the built-in field reference.</p>
   </div>
@@ -44,7 +44,7 @@
       <section id="install">
         <h2>Install and launch</h2>
         <ol>
-          <li>Download <b>SOLFALL-Godot4-0.6.4-win64.zip</b> from the <a href="index.html">download page</a>.</li>
+          <li>Download <b>SOLFALL-Godot4-0.6.5-win64.zip</b> from the <a href="index.html">download page</a>.</li>
           <li>Right-click the zip, choose <b>Extract All</b>, and unzip it anywhere on your PC.</li>
           <li>Open the unzipped folder and double-click <b>SOLFALL.exe</b>.</li>
           <li>If Windows SmartScreen shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
@@ -153,8 +153,27 @@
           <li>Press <b>U</b> to open the Autonomous Fleet panel. Drones and humanoid robots are fabricated at the Fabricator Workshop.</li>
           <li>The Scout Drone and Mining Drone need the <b>Drone Bay &amp; Telemetry</b> research. The Vanguard MK-I Humanoid needs <b>Vanguard Humanoid Robotics</b>.</li>
           <li>You begin with a starter Vanguard MK-I humanoid robot outside your HAB (bandwidth for 2 drones and 3 humanoid robots). Each Drone Bay adds 2 drone slots and 1 humanoid slot.</li>
-          <li>Robots start <b>Idle</b> awaiting your orders. Assign a directive on its card in <b>U</b>: <b>Idle</b>, <b>Auto (Mine &amp; Defend)</b>, <b>Mine Only</b>, or <b>Guard / Fight</b>. You can also press <b>E</b> on a robot to cycle its directive or field-repair it if disabled.</li>
+          <li>Robots start <b>Idle</b> awaiting your orders. Assign a directive on its card in <b>U</b>: <b>Idle</b>, <b>Mine / Mine &amp; Refine / Haul</b>, <b>Mine Only</b>, or <b>Guard / Fight</b>. You can also press <b>E</b> on a robot to cycle its directive or field-repair it if disabled.</li>
           <li>Mining units haul ore back to base. The panel shows drone bandwidth, humanoid bays, and total ore hauled.</li>
+        </ul>
+      </section>
+
+      
+      <section id="robotics-v065">
+        <h2>Specialist Crews, Robotics Task Panel [U] &amp; Fleet Roster [N]</h2>
+        <ul>
+          <li>Every robot — including your starter Vanguard MK-I — spawns <b>IDLE</b> and awaits your explicit orders (zero auto-assignment).</li>
+          <li>Press <b>U</b> to open the <b>Robotics Task Panel</b>: multi-select units on the left, pick a task (<b>Mine</b>, <b>Mine &amp; Refine</b>, <b>Haul</b>, <b>Staff Lab</b>, <b>Guard Area</b>, <b>Escort</b>, <b>Command Post</b>, <b>Recall</b>), choose an ore from the color-coded Mineral Picker (showing nearest deposit distance and tool-tier requirements), set <b>Loop Forever</b> / <b>Until Storage Has X</b> / <b>Deliver X Units</b>, and build an ordered Task Queue.</li>
+          <li>Press <b>N</b> to toggle the floating <b>Fleet Roster</b> HUD window during live gameplay without pausing; hold or tap <b>Alt</b> for a free cursor to drag, resize, minimize, Ctrl-Click multi-select, and right-click assets to issue instant orders.</li>
+        </ul>
+      </section>
+
+      <section id="certs-and-batteries">
+        <h2>Field Certifications [K], Research Prerequisites [J] &amp; Battery Upgrades (Mk I–V)</h2>
+        <ul>
+          <li>Press <b>K</b> to queue real-time <b>Field Certifications (Levels I–V)</b> across 8 tracks (Mining, Refining, Fabrication, Research, Robotics, Survival, Combat, Piloting). Training continues offline for up to 72 hours.</li>
+          <li>In the <b>Research Lab [J]</b>, every blueprint displays its prerequisite chain with green ✔ and red ✖ checkmarks.</li>
+          <li>To upgrade your Starter HAB Battery or any Battery Bank from <b>Mk I</b> up to <b>Mk V</b>, first research <b>Battery Storage Mk II–V</b> in the Research Lab (each tier builds on the previous one), then stand at or inside the battery and upgrade it in <b>Build [B]</b>.</li>
         </ul>
       </section>
 
@@ -171,7 +190,7 @@
       <section id="daynight">
         <h2>Day, night, and solar flares</h2>
         <ul>
-          <li>In v0.6.4, one sol lasts 16 real minutes: 80% daylight and 20% night.</li>
+          <li>In v0.6.5, one sol lasts 16 real minutes: 80% daylight and 20% night.</li>
           <li>Solar Arrays stop producing power at night, and nights are much colder, so suit power drains faster.</li>
           <li>Solar flares happen only on every 10th sol: Sol 10, 20, 30, and so on. A warning appears before the flare hits. Get inside, ideally a Radiation Storm Shelter.</li>
           <li>A hostile alien predator — the Rift Stalker — roams the outer ridges. Your Emergency Arc Pistol is ready from the start on <b>2</b>, and powered Auto-Turrets defend the base.</li>
