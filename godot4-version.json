@@ -1,10 +1,10 @@
 {
-  "version": "0.6.10",
-  "tag": "v0.6.10-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.10-godot4/SOLFALL-Godot4-0.6.10-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.6.10-godot4/SOLFALL-Godot4-0.6.10-win64.zip",
-  "sha256": "7cb8b3e1e657f0399d4c5015dc4460f055de748e8f0b32c63ad46e55c9e331b5",
-  "size_bytes": 176170325,
-  "notes": "Hotfix: clicking the floating Fleet Roster [N] (rows, order bar, title bar, right-click context menus) or the Robotics panel [U] no longer swings the pickaxe or fires the mining laser; clicks on any UI panel, button, hint card or context menu never trigger tool use, sidearm fire, the rover drill or building placement, including a press that starts on a panel and is dragged off or held while Alt re-captures the cursor, and tool use is blocked while the Alt free cursor or any menu is open; normal clicks in the world still use your tool. Outdoor footsteps on the Martian surface are about half as loud (-6 dB); interior footsteps are unchanged.",
+  "version": "0.7.0",
+  "tag": "v0.7.0-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.0-godot4/SOLFALL-Godot4-0.7.0-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.0-godot4/SOLFALL-Godot4-0.7.0-win64.zip",
+  "sha256": "71e73630f2b250906a7625044d5d99ebf60c3fa33dda25daff32b2a84daa9879",
+  "size_bytes": 180709859,
+  "notes": "SOLFALL v0.7.0: Real two-hatch airlock chambers with interlocking hatches, chamber hold, live kPa gauges & red/green status lights, full-cycle hiss + equalize clunk, visor frost/dust streaks, fixed Refinery-Workshop & Workshop-Lab tunnels with merged handrails/cable trays/grating normals/warning-stripe sills, non-mirrored signs, interior hum in tunnels, thin-air muffled outdoor wind, toggleable head bob, smoother dusk, fixed toast timing, Codex links, hint progression, and a rebuilt auto-updater (left-side status pill, automatic download & fixed Windows installer).",
   "released": "2026-12-30"
 }
