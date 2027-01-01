@@ -1,10 +1,10 @@
 {
-  "version": "0.9.0",
-  "tag": "v0.9.0-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.9.0-godot4/SOLFALL-Godot4-0.9.0-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.9.0-godot4/SOLFALL-Godot4-0.9.0-win64.zip",
-  "sha256": "4099e36dbbe3626543cf31944fabbf520f0b2b7eefd47b01e5859d1debde7c33",
-  "size_bytes": 226795125,
-  "notes": "SOLFALL v0.9.0: Realistic Building Interiors & Finite Mars Mining Fields — room-specific lighting moods (<=2 shadowed lights/room + ReflectionProbes), live ECLSS life-support panel with analog gauges, airlock dust mat, boot brush & hung MK-V EVA suit rack, tracked-in regolith & grime decals, MultiMesh clutter (hydroponic grow tray, chess set, crates, tools, core samples), and frosted viewports; finite realistic Mars Mining Fields (Subsurface Ice Scarps, Hematite Blueberry Fields, Gypsum & Sulfate Veins, Perchlorate Soil Beds, Phyllosilicate Clay Beds, Iron-Nickel Meteorites) with natural PBR tints and no glowing crystals; Orbital Survey Map overlay ([O]) & Handheld Spectrometer pulse ([Q]); Dig Decals & spoil piles; Drill Rig placement on mining fields via green/red holograms; articulated Mars Rover Cargo Trailer hauling; Robot & Drone field mining; and seamless v5->v6 save migration.",
+  "version": "0.9.1",
+  "tag": "v0.9.1-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.9.1-godot4/SOLFALL-Godot4-0.9.1-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.9.1-godot4/SOLFALL-Godot4-0.9.1-win64.zip",
+  "sha256": "d9c786a8aa7ba647b057e15c23320c06ccb1d2b4a24c29528fe86f481921fb10",
+  "size_bytes": 227113727,
+  "notes": "SOLFALL v0.9.1: Suit Realism Pass Two, Helmet Lamp Modes & Thermal Budget — rebuilt original dark-charcoal MK-VI pressurized EVA suit (bulky quilted soft limbs, segmented shoulder/elbow/knee bellows, built-in gaiter boots, contoured helmet with thin visor rim, enlarged PLSS backpack, bold SOLFALL role bands); real vapor-deposited gold mirror visor reflecting Mars sky/horizon/sun; patchy regolith dust on boots, knees & gloves; full quilted forearm & glove in first person with every tool/weapon and legs & boots visible when looking down; slower stiffer suited walk (3.1 m/s), 0.38g Mars lope (5.4 m/s), raycast Foot IK, acceleration sway & synced LOD1/LOD2 skeletons; [L] Helmet Lamp modes (Off / Spot / Flood); and Day/Night Suit Thermal & Power Budget with craftable White Thermal Overcover at the Kit Bench [F], live Wrist Display [T] & HUD readouts.",
   "released": "2027-01-01"
 }
