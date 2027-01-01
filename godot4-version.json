@@ -1,10 +1,10 @@
 {
-  "version": "0.8.0",
-  "tag": "v0.8.0-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.8.0-godot4/SOLFALL-Godot4-0.8.0-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.8.0-godot4/SOLFALL-Godot4-0.8.0-win64.zip",
-  "sha256": "0f6a9a5ff4b86d303c01bc8548d154cfdd03b5f85b8e46f515a20649700b923c",
-  "size_bytes": 176490566,
-  "notes": "SOLFALL v0.8.0: Full original SOLFALL MK-IV astronaut body & suit (true first-person torso/legs/boots, full-body sun shadow with FP-hidden helmet, role livery stripes, live PLSS backpack O2/power strips, [Z] third-person camera toggle, rotatable 3D suit previews in Cargo [Tab] and Kit Bench); iGPU-friendly graphics upgrade (drifting airborne dust, layered analytical height haze/fog, denser MultiMesh rock & fine-gravel scatter with distance fade, CC0 triplanar terrain textures & close-up detail normals, dawn/day/dusk/night color grading, subtle visor sun-glare); diegetic left-forearm Wrist Display ([T]) + suit leak patching (hold [P] with Day-1 craftable Suit Patch Kits); and Green/Red Hologram building placement with port/edge/grid snapping ([F] toggle, [R] rotate, [M] relocate) & 8-category Build Menu [B].",
+  "version": "0.8.1",
+  "tag": "v0.8.1-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.8.1-godot4/SOLFALL-Godot4-0.8.1-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.8.1-godot4/SOLFALL-Godot4-0.8.1-win64.zip",
+  "sha256": "23850c55d46b75a8501250846c67ab1989afd1e9079f1458180b50a86eb70f84",
+  "size_bytes": 226614510,
+  "notes": "SOLFALL v0.8.1: Photoreal MK-V EVA Suit & Movement Realism Overhaul \u2014 bulky pressurized 38k-tri hero suit (with 15k LOD1 & 5.4k LOD2 for Intel iGPU), sculpted cloth folds & Blender BVH-baked crevice AO, 2K woven ortho-fabric PBR with seams/patches/webbing/buckles/umbilical hoses, scuffed composite armor with edge wear, Mars dust soaked into boots/shins/knees, mirror-gold Fresnel visor with dual LED lamps, thick segmented rubber-grip gloves; 22 retargeted Quaternius CC0 motion-captured animations blended via AnimationTree velocity BlendSpace2D, slope Foot IK, PLSS backpack sway, and 0.38g Mars jump feel; matching sculpted MK-V first-person EVA arms across Pickaxe, Mining Laser, Arc Pistol/Pulse Sidearm, and Wrist Display ([T]); plus ACES tonemapping, Medium+ SSAO, and High-tier TAA.",
   "released": "2027-01-01"
 }
