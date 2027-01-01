@@ -1,10 +1,10 @@
 {
-  "version": "0.7.1",
-  "tag": "v0.7.1-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.1-godot4/SOLFALL-Godot4-0.7.1-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.1-godot4/SOLFALL-Godot4-0.7.1-win64.zip",
-  "sha256": "4bbb3cf7db83d6a0a03bedb567a3ae4cd4626574acbcc1c07c13f73a652ab6cd",
-  "size_bytes": 184436554,
-  "notes": "SOLFALL v0.7.1: Hardened Windows auto-updater (PID wait, .bak backup/rollback, old-exe relaunch on failure, DisableDelayedExpansion + %% path escaping), fixed Refinery-Workshop and Workshop-Lab tunnel collisions & interior overlap across +/-0.9 m offsets, Starter HAB robot airlock exit & hatch interlock, fixed exit blow-down -6% O2 cost, brushed gunmetal hatch seal bezels, stronger edge visor frost, captured-mode floating-panel click guard, and Solar Array hint priority on daytime power deficit.",
-  "released": "2026-12-30"
+  "version": "0.8.0",
+  "tag": "v0.8.0-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.8.0-godot4/SOLFALL-Godot4-0.8.0-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.8.0-godot4/SOLFALL-Godot4-0.8.0-win64.zip",
+  "sha256": "0f6a9a5ff4b86d303c01bc8548d154cfdd03b5f85b8e46f515a20649700b923c",
+  "size_bytes": 176490566,
+  "notes": "SOLFALL v0.8.0: Full original SOLFALL MK-IV astronaut body & suit (true first-person torso/legs/boots, full-body sun shadow with FP-hidden helmet, role livery stripes, live PLSS backpack O2/power strips, [Z] third-person camera toggle, rotatable 3D suit previews in Cargo [Tab] and Kit Bench); iGPU-friendly graphics upgrade (drifting airborne dust, layered analytical height haze/fog, denser MultiMesh rock & fine-gravel scatter with distance fade, CC0 triplanar terrain textures & close-up detail normals, dawn/day/dusk/night color grading, subtle visor sun-glare); diegetic left-forearm Wrist Display ([T]) + suit leak patching (hold [P] with Day-1 craftable Suit Patch Kits); and Green/Red Hologram building placement with port/edge/grid snapping ([F] toggle, [R] rotate, [M] relocate) & 8-category Build Menu [B].",
+  "released": "2027-01-01"
 }

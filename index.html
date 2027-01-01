@@ -16,14 +16,14 @@
         <a href="index.html" aria-current="page">Download</a>
         <a href="how-to-play.html">How to Play</a>
       </nav>
-      <div class="ver">v0.7.1</div>
+      <div class="ver">v0.8.0</div>
     </header>
     <main class="hero-copy">
       <p class="eyebrow">JEZERO SECTOR • FIRST-PERSON MARS SURVIVAL</p>
       <h1>Crash-land on Mars.<br />Build a colony you can walk inside.</h1>
       <p class="pitch">SOLFALL is an original first-person 3D survival game for Windows. Mine finite ore deposits, refine minerals, research blueprints, fabricate parts, and keep oxygen, water, food, and suit integrity alive through freezing nights and solar flares.</p>
       <div class="hero-actions">
-        <a class="download" href="https://github.com/mbuller81/solfall-downloads/releases/download/v0.7.1-godot4/SOLFALL-Godot4-0.7.1-win64.zip">Download for Windows</a>
+        <a class="download" href="https://github.com/mbuller81/solfall-downloads/releases/download/v0.8.0-godot4/SOLFALL-Godot4-0.8.0-win64.zip">Download for Windows</a>
         <a class="howto-link" href="how-to-play.html">How to Play</a>
       </div>
       <p class="meta">Windows 10/11 (64-bit) • Native .exe • about 172 MiB • auto-updates on launch</p>
@@ -32,10 +32,10 @@
 
   <section class="panel" id="install">
     <p class="eyebrow">NATIVE WINDOWS BUILD • GODOT 4</p>
-    <h2>Install SOLFALL v0.7.1</h2>
+    <h2>Install SOLFALL v0.8.0</h2>
     <p class="pitch">A native Windows game built with Godot 4: curved colony modules linked by walkable pressurized corridors, a drivable six-wheeled exploration rover, hostile alien creatures, and real-time Mars lighting.</p>
     <ol class="steps">
-      <li>Download <b>SOLFALL-Godot4-0.7.1-win64.zip</b> and unzip it anywhere on your PC.</li>
+      <li>Download <b>SOLFALL-Godot4-0.8.0-win64.zip</b> and unzip it anywhere on your PC.</li>
       <li>Double-click <b>SOLFALL.exe</b> (uses Direct3D 12 by default).</li>
       <li>If Windows SmartScreen shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
       <li>Optional Vulkan fallback: run <code>SOLFALL.exe --rendering-driver vulkan</code> from Command Prompt or PowerShell.</li>
@@ -67,7 +67,8 @@
   <section class="panel" id="changelog">
     <h2>Changelog</h2>
     <div class="changelog">
-      <article class="change"><h3>v0.7.1</h3><p>Auto-updater hardening, tunnel fixes &amp; airlock polish: the Windows update applier now waits for the game PID to exit, backs up SOLFALL.exe to .bak with automatic rollback and old-exe relaunch on failure, and safely handles paths containing spaces, !, %, &amp;, or parentheses. Fixed Refinery&harr;Workshop and Workshop&harr;Lab tunnel collisions and interior zone overlap across &plusmn;0.9 m offsets both ways; robots inside the Starter HAB now exit cleanly through the front airlock chamber with interlocking hatch animation; fixed exit emergency blow-down -6% O2 cost; replaced solid-black hatch seal rings with brushed gunmetal bezels and tinted portholes; strengthened crystalline visor frost around the screen edges; blocked captured-mode tool swings when clicking visible floating panels; and prioritized Solar Array hints during daytime power deficits.</p></article>
+      <article class="change"><h3>v0.8.0</h3><p>Full Astronaut Suit, iGPU Graphics Upgrade, Wrist Display &amp; Hologram Building: added the original SOLFALL MK-IV Field Suit with a true first-person body (look down to see torso, legs &amp; boots), full-body sun shadows with FP-hidden helmet, role accent stripes, live PLSS backpack O2/power LEDs, [Z] Third-Person camera toggle, and rotatable 3D full-body suit previews in Cargo [Tab] and the Kit Bench. Upgraded Mars visuals for integrated GPUs with drifting airborne dust, layered analytical height haze/fog, denser MultiMesh rock &amp; gravel scatter with distance fade, CC0 triplanar terrain textures &amp; detail normals, dawn/day/dusk/night color grading, and subtle visor sun-glare. Added a diegetic left-forearm Wrist Display ([T]) plus Suit Leaks &amp; Patching (hold [P] with Day-1 craftable Suit Patch Kits). Upgraded Build [B] with green/red scanline hologram placement, left-side validation reasons, port/edge/grid snapping ([F] toggle, [R] rotate, [M] relocate), and an 8-category Build Menu.</p></article>
+        <article class="change"><h3>v0.7.1</h3><p>Auto-updater hardening, tunnel fixes &amp; airlock polish: the Windows update applier now waits for the game PID to exit, backs up SOLFALL.exe to .bak with automatic rollback and old-exe relaunch on failure, and safely handles paths containing spaces, !, %, &amp;, or parentheses. Fixed Refinery&harr;Workshop and Workshop&harr;Lab tunnel collisions and interior zone overlap across &plusmn;0.9 m offsets both ways; robots inside the Starter HAB now exit cleanly through the front airlock chamber with interlocking hatch animation; fixed exit emergency blow-down -6% O2 cost; replaced solid-black hatch seal rings with brushed gunmetal bezels and tinted portholes; strengthened crystalline visor frost around the screen edges; blocked captured-mode tool swings when clicking visible floating panels; and prioritized Solar Array hints during daytime power deficits.</p></article>
       <article class="change"><h3>v0.7.0</h3><p>Building traversal realism, bug fixes &amp; rebuilt auto-updater: every pressurized exterior door now has a real ~2.35 m two-hatch airlock chamber with interlocking inner and outer hatches that are never both open at once, fixed-deceleration chamber hold, wall-mounted kPa pressure gauges and red/green status lamps, full-cycle hiss with an equalize clunk, and visor frost on exit / faint dust streaks on entry. Fixed Refinery&harr;Workshop tunnel colliders and built the Workshop&harr;Lab pressurized tunnel; fixed mirrored tunnel wayfinding signs; added merged handrails, overhead cable trays, grating floor normals, and yellow/black warning-stripe sills; carried the interior hum through tunnels with thin-air muffled outdoor wind; added subtle sill step-over and toggleable walking head bob; smoothed dusk twilight with DAWN/DAY/DUSK/NIGHT labels; fixed pressurized toast timing, Codex links, and Next-Step Hint progression; and rebuilt the in-game auto-updater with a visible left-side status pill, automatic download, and fixed Windows restart installer. <b>If you're on v0.6.10 or older, download v0.7.0 manually once; after that the game updates itself.</b></p></article>
       <article class="change"><h3>v0.6.10</h3><p>Hotfix: clicking the floating Fleet Roster <b>[N]</b> (rows, order bar, title bar and right-click context menus) or the Robotics panel <b>[U]</b> no longer swings the pickaxe or fires the mining laser. Clicks on any UI panel, button, hint card or context menu never trigger tool use, sidearm fire, the rover drill or building placement, including a press that starts on a panel and is dragged off it; tool use is also blocked while the <b>Alt</b> free cursor or any menu is open. Normal clicks in the world still use your tool. Outdoor footsteps on the Martian surface are about half as loud (-6 dB); interior footsteps are unchanged.</p></article>
       <article class="change"><h3>v0.6.9</h3><p>Bug-fix and polish pass: cleared the HAB exterior doorway across &plusmn;0.9 m offsets with zero corner wedging; wired Fleet Roster <b>[N]</b> left-click orders (MINE LOOP, GUARD, ESCORT, IDLE) to the live robot task queue API; unified Starter HAB interior detection so exterior exits and entries run a single airlock cycle and Refinery&rarr;HAB tunnel returns trigger zero cycles; smooth twilight across dusk with no brightness step at 0.80; Next-Step Hints now prioritize crafting, power, robots, Kit Bench, and Nuclear Reactor ahead of an idle Lab; fixed inverted rock normals and removed the dark patch beside the crashed ship hull; added <b>View in Codex</b> links to disabled reasons in Build, Research, and Terraforming Tower panels; balanced HAB floor brightness; and upgraded close-range terrain UDN detail normals and horizon-to-zenith Mars sky variation.</p></article>
@@ -82,8 +83,8 @@
 
   
   <section class="panel" id="whats-new-0610">
-    <p class="eyebrow">RELEASE NOTES • v0.7.1</p>
-    <h2>What's New in SOLFALL v0.7.1</h2>
+    <p class="eyebrow">RELEASE NOTES • v0.8.0</p>
+    <h2>What's New in SOLFALL v0.8.0</h2>
     <ul class="steps">
       <li><b>UI Clicks No Longer Fire Your Tool:</b> Clicking the floating Fleet Roster <b>[N]</b> (including its MINE LOOP, GUARD, ESCORT and IDLE order bar, unit rows, title bar and right-click context menus) or the Robotics panel <b>[U]</b> no longer swings the pickaxe or fires the mining laser.</li>
       <li><b>Every Panel Protected:</b> Clicks on any UI panel or button, including Codex <b>[C]</b>, Kit Bench <b>[F]</b>, Build <b>[B]</b>, Cargo, Certifications <b>[K]</b>, Research <b>[J]</b>, the Next-Step hint card and context menus, never trigger tool use, sidearm fire, the rover drill or building placement.</li>
