@@ -1,10 +1,10 @@
 {
-  "version": "0.10.0",
-  "tag": "v0.10.0-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.10.0-godot4/SOLFALL-Godot4-0.10.0-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.10.0-godot4/SOLFALL-Godot4-0.10.0-win64.zip",
-  "sha256": "ede7227829dc72d4c629ec1fe97e5fd26b3408079118b488200ebfe43ea4564b",
-  "size_bytes": 282874002,
-  "notes": "SOLFALL v0.10.0: 6 km Streamed Mars World & Tier-1 Harvester Drones — expands Mars into a 6.08 km x 6.08 km chunked world (3000 m radius) with 4 major regional landmarks (Ares Crater Rim, North Polar Ice Scarp, Valles Scarp Mesa, and Barchan Dune Sea), smooth wind-drift polar frost, triplanar-mapped ice cliffs, and PBR weathered basalt rocks with top-face dust; adds Tier-1 Harvester Drones (Cache Runner hauler and Dust Skimmer regolith harvester), the Blast Apron launch/recharge pad, Drone Ops skill certification, Fleet Roster [N] drone orders, and a zoomable/pannable Survey Map [O] with direct click-to-dispatch drone routing. Saved colonies in %APPDATA%\\Godot\\app_userdata\\SOLFALL\\ are preserved automatically across updates.",
+  "version": "0.10.1",
+  "tag": "v0.10.1-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.10.1-godot4/SOLFALL-Godot4-0.10.1-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.10.1-godot4/SOLFALL-Godot4-0.10.1-win64.zip",
+  "sha256": "4b7800049609dcf38b7e4b2e183af4fb723f13fb00d112c86a8dfbc5c01e28e0",
+  "size_bytes": 318813831,
+  "notes": "SOLFALL v0.10.1: Cleanup, Drone Progression & First-Person Realism Pass — adds Cache Runner, Dust Skimmer, and Blast Apron to normal blueprint research and build menus; clears dirt from the Workshop and Medbay tubes for smooth doorway and tunnel walking; enforces the Cache Runner lift weight limit with a visible winched ore canister and caps the Dust Skimmer hopper; overhauls the first-person view with realistic dark charcoal legs, knee pads, and boots when looking down, a matching dark charcoal EVA arm and glove, and a newly forged geological rock pickaxe; clears Ares Crater haze, rebuilds the airlock and solar array, upgrades base assets, sharpens basalt rocks, lights the airlock chamber, and softens the dust devil into a smooth swirling column. Saved colonies in %APPDATA%\\Godot\\app_userdata\\SOLFALL\\ are preserved automatically across updates.",
   "released": "2027-01-01"
 }
