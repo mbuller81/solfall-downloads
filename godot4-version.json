@@ -1,10 +1,10 @@
 {
-  "version": "0.9.1",
-  "tag": "v0.9.1-godot4",
-  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.9.1-godot4/SOLFALL-Godot4-0.9.1-win64.zip",
-  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.9.1-godot4/SOLFALL-Godot4-0.9.1-win64.zip",
-  "sha256": "d9c786a8aa7ba647b057e15c23320c06ccb1d2b4a24c29528fe86f481921fb10",
-  "size_bytes": 227113727,
-  "notes": "SOLFALL v0.9.1: Suit Realism Pass Two, Helmet Lamp Modes & Thermal Budget — rebuilt original dark-charcoal MK-VI pressurized EVA suit (bulky quilted soft limbs, segmented shoulder/elbow/knee bellows, built-in gaiter boots, contoured helmet with thin visor rim, enlarged PLSS backpack, bold SOLFALL role bands); real vapor-deposited gold mirror visor reflecting Mars sky/horizon/sun; patchy regolith dust on boots, knees & gloves; full quilted forearm & glove in first person with every tool/weapon and legs & boots visible when looking down; slower stiffer suited walk (3.1 m/s), 0.38g Mars lope (5.4 m/s), raycast Foot IK, acceleration sway & synced LOD1/LOD2 skeletons; [L] Helmet Lamp modes (Off / Spot / Flood); and Day/Night Suit Thermal & Power Budget with craftable White Thermal Overcover at the Kit Bench [F], live Wrist Display [T] & HUD readouts.",
+  "version": "0.9.2",
+  "tag": "v0.9.2-godot4",
+  "url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.9.2-godot4/SOLFALL-Godot4-0.9.2-win64.zip",
+  "download_url": "https://github.com/mbuller81/solfall-downloads/releases/download/v0.9.2-godot4/SOLFALL-Godot4-0.9.2-win64.zip",
+  "sha256": "b9d05c7969af09b8e3410e6117ba03f231fb13d0c5460a5d78e54526ad451454",
+  "size_bytes": 243487086,
+  "notes": "SOLFALL v0.9.2: World Realism Pass, Original DUNERUNNER MK-1 Rover & Character Realism Overhaul — rebuilt Martian sky, terrain haze, dust devil vortexes, fractured polar ice scarps, mineral outcrops, pressurized habitat interiors & beveled furniture; replaced the rover with the 100% original 6-wheel SOLFALL DUNERUNNER MK-1 pressurized-cab hauler and 4-wheel cargo trailer; fixed the HUD active weapon/tool label; overhauled the dark-charcoal MK-VI EVA suit with cloth-simulated folds, CC0 ripstop weave, vapor-deposited gold visor reflecting the Mars sky/horizon, articulated 5-finger first-person gloves, and a clean first-person look-down showing thighs and boots with no waist dome. Saved colonies live in %APPDATA%\\Godot\\app_userdata\\SOLFALL\\ on Windows and are preserved automatically across updates.",
   "released": "2027-01-01"
 }
